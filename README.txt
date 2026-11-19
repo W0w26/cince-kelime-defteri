@@ -1,7 +1,7 @@
 ÇİNCE KELİME DEFTERİ 
 
 Özellikler
-- Liste: 11 ders, 138 kelime, örnek cümleler, ders notları, tona göre renkli pinyin,
+- Liste: 13 ders, 165 kelime, örnek cümleler, ders notları, tona göre renkli pinyin,
   tahtadaki hatalı pinyin düzeltmeleri.
 - Arama: hanzi, Türkçe ya da pinyin (tonsuz yazabilirsin: "yinyue").
 - Ders filtresi: tek ders ya da birkaç ders seç; kartlar ve test de bu seçime uyar.

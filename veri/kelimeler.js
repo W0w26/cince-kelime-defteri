@@ -2054,6 +2054,31 @@ window.KELIME_VERISI = {
      "h": "这是我的名片。",
      "p": "Zhè shì wǒ de míngpiàn.",
      "tr": "Bu benim kartvizitim."
+    },
+    {
+     "h": "你说一下。",
+     "p": "Nǐ shuō yíxià.",
+     "tr": "Bir söylesene."
+    },
+    {
+     "h": "我们认识一下。",
+     "p": "Wǒmen rènshi yíxià.",
+     "tr": "Bir tanışalım."
+    },
+    {
+     "h": "我的中文名字是阿珠。",
+     "p": "Wǒ de Zhōngwén míngzi shì Āzhū.",
+     "tr": "Benim Çince adım Āzhū."
+    },
+    {
+     "h": "你有没有中文名字？ — 没有。",
+     "p": "Nǐ yǒu méiyǒu Zhōngwén míngzi? — Méiyǒu.",
+     "tr": "Çince adın var mı? — Yok."
+    },
+    {
+     "h": "这是我的名片。— 我看一下。",
+     "p": "Zhè shì wǒ de míngpiàn. — Wǒ kàn yíxià.",
+     "tr": "Bu benim kartvizitim. — Bir bakayım."
     }
    ]
   },
@@ -2062,7 +2087,8 @@ window.KELIME_VERISI = {
    "baslik": "Okul ve tanışma",
    "notlar": [
     "教 'öğretmek' anlamında jiāo (1. ton) okunur. 4. tonla jiào, 教师 / 教室 gibi kelimelerde geçer.",
-    "…系的学生: …bölümünün öğrencisi. 我是中文系的学生。"
+    "…系的学生: …bölümünün öğrencisi. 我是中文系的学生。",
+    "Ünite 7'nin kelimeleri 10. ve 11. derste."
    ],
    "kelimeler": [
     {
@@ -2162,6 +2188,433 @@ window.KELIME_VERISI = {
      "h": "我的专业是中文。",
      "p": "Wǒ de zhuānyè shì Zhōngwén.",
      "tr": "Benim alanım Çince."
+    },
+    {
+     "h": "我介绍一下。这是我哥哥。这是我朋友。",
+     "p": "Wǒ jièshào yíxià. Zhè shì wǒ gēge. Zhè shì wǒ péngyou.",
+     "tr": "Tanıştırayım. Bu benim ağabeyim. Bu benim arkadaşım."
+    },
+    {
+     "h": "你的专业是什么？",
+     "p": "Nǐ de zhuānyè shì shénme?",
+     "tr": "Senin alanın ne?"
+    },
+    {
+     "h": "你学习什么专业？— 我学习汉语专业。",
+     "p": "Nǐ xuéxí shénme zhuānyè? — Wǒ xuéxí Hànyǔ zhuānyè.",
+     "tr": "Hangi bölümde okuyorsun? — Çince bölümünde okuyorum."
+    },
+    {
+     "h": "我老师的朋友",
+     "p": "wǒ lǎoshī de péngyou",
+     "tr": "öğretmenimin arkadaşı"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "baslik": "Ölçü kelimeleri ve aile",
+   "notlar": [
+    "Ölçü kelimesi (量词): sayı + ölçü kelimesi + isim. 一个弟弟, 三个中国朋友, 十个汉语老师.",
+    "个 genel ölçü kelimesi; 口 aile bireyleri için (几口人); 张 yassı şeyler için (照片, 名片).",
+    "2 tane derken 二 (èr) değil 两 (liǎng) denir: 两个弟弟, 两口人, 两张照片.",
+    "这/那/哪 + 个: 这个 bu, 那个 o, 哪个 hangisi.",
+    "家 = 宀 çatı + 豕 domuz: çatının altında domuz, ev."
+   ],
+   "kelimeler": [
+    {
+     "h": "个",
+     "p": "gè",
+     "tr": "tane, adet (genel ölçü kelimesi)",
+     "not": "Ölçü kelimesi olarak çoğu zaman nötr tonla okunur: ge",
+     "ornek": {
+      "h": "我有三个中国朋友。",
+      "p": "Wǒ yǒu sān ge Zhōngguó péngyou.",
+      "tr": "Üç Çinli arkadaşım var."
+     }
+    },
+    {
+     "h": "几",
+     "p": "jǐ",
+     "tr": "kaç? (1-10 arası sayılar için)",
+     "ornek": {
+      "h": "你有几个弟弟？",
+      "p": "Nǐ yǒu jǐ ge dìdi?",
+      "tr": "Kaç küçük erkek kardeşin var?"
+     }
+    },
+    {
+     "h": "家",
+     "p": "jiā",
+     "tr": "ev, aile",
+     "not": "宀 çatı + 豕 domuz",
+     "ornek": {
+      "h": "你们家有几口人？",
+      "p": "Nǐmen jiā yǒu jǐ kǒu rén?",
+      "tr": "Ailenizde kaç kişi var?"
+     }
+    },
+    {
+     "h": "口",
+     "p": "kǒu",
+     "tr": "ağız; aile bireyleri için ölçü kelimesi",
+     "ornek": {
+      "h": "我们家有五口人。",
+      "p": "Wǒmen jiā yǒu wǔ kǒu rén.",
+      "tr": "Ailemiz beş kişi."
+     }
+    },
+    {
+     "h": "和",
+     "p": "hé",
+     "tr": "ve (isimleri bağlar)",
+     "ornek": {
+      "h": "爸爸，妈妈，哥哥，弟弟和我。",
+      "p": "Bàba, māma, gēge, dìdi hé wǒ.",
+      "tr": "Babam, annem, ağabeyim, küçük kardeşim ve ben."
+     }
+    },
+    {
+     "h": "张",
+     "p": "zhāng",
+     "tr": "tane (yassı şeyler için ölçü kelimesi)",
+     "ornek": {
+      "h": "这是一张名片。",
+      "p": "Zhè shì yì zhāng míngpiàn.",
+      "tr": "Bu bir kartvizit."
+     }
+    },
+    {
+     "h": "照片",
+     "p": "zhàopiàn",
+     "tr": "fotoğraf",
+     "tahta": "zhàopian",
+     "ornek": {
+      "h": "我有两张照片。",
+      "p": "Wǒ yǒu liǎng zhāng zhàopiàn.",
+      "tr": "İki fotoğrafım var."
+     }
+    },
+    {
+     "h": "两",
+     "p": "liǎng",
+     "tr": "iki (tane)",
+     "not": "Sayarken 二 èr; 'iki tane' derken 两",
+     "ornek": {
+      "h": "我有两个弟弟。",
+      "p": "Wǒ yǒu liǎng ge dìdi.",
+      "tr": "İki küçük erkek kardeşim var."
+     }
+    },
+    {
+     "h": "还",
+     "p": "hái",
+     "tr": "ayrıca, bir de",
+     "ornek": {
+      "h": "我要咖啡，还要水。",
+      "p": "Wǒ yào kāfēi, hái yào shuǐ.",
+      "tr": "Kahve istiyorum, bir de su."
+     }
+    },
+    {
+     "h": "水",
+     "p": "shuǐ",
+     "tr": "su",
+     "ornek": {
+      "h": "我要水。",
+      "p": "Wǒ yào shuǐ.",
+      "tr": "Su istiyorum."
+     }
+    },
+    {
+     "h": "姐姐",
+     "p": "jiějie",
+     "tr": "abla",
+     "ornek": {
+      "h": "我有三个姐姐，还有一个哥哥。",
+      "p": "Wǒ yǒu sān ge jiějie, hái yǒu yí ge gēge.",
+      "tr": "Üç ablam, bir de ağabeyim var."
+     }
+    },
+    {
+     "h": "妹妹",
+     "p": "mèimei",
+     "tr": "kız kardeş (küçük)",
+     "ornek": {
+      "h": "我有一个妹妹。",
+      "p": "Wǒ yǒu yí ge mèimei.",
+      "tr": "Bir kız kardeşim var."
+     }
+    },
+    {
+     "h": "一共",
+     "p": "yígòng",
+     "tr": "toplam, toplamda",
+     "tahta": "yī gòng",
+     "not": "一, 4. tondan önce yí okunur",
+     "ornek": {
+      "h": "我们家一共有五口人。",
+      "p": "Wǒmen jiā yígòng yǒu wǔ kǒu rén.",
+      "tr": "Ailemiz toplam beş kişi."
+     }
+    },
+    {
+     "h": "当然",
+     "p": "dāngrán",
+     "tr": "elbette, tabii ki",
+     "ornek": {
+      "h": "你也要咖啡吗？— 当然要。",
+      "p": "Nǐ yě yào kāfēi ma? — Dāngrán yào.",
+      "tr": "Sen de kahve ister misin? — Tabii ki."
+     }
+    },
+    {
+     "h": "真",
+     "p": "zhēn",
+     "tr": "gerçekten",
+     "ornek": {
+      "h": "今天天气真好。",
+      "p": "Jīntiān tiānqì zhēn hǎo.",
+      "tr": "Bugün hava gerçekten güzel."
+     }
+    },
+    {
+     "h": "做",
+     "p": "zuò",
+     "tr": "yapmak",
+     "ornek": {
+      "h": "你做什么？",
+      "p": "Nǐ zuò shénme?",
+      "tr": "Ne yapıyorsun?"
+     }
+    },
+    {
+     "h": "做饭",
+     "p": "zuòfàn",
+     "tr": "yemek yapmak",
+     "not": "吃饭 chīfàn = yemek yemek",
+     "ornek": {
+      "h": "我妈妈做饭。",
+      "p": "Wǒ māma zuòfàn.",
+      "tr": "Annem yemek yapıyor."
+     }
+    },
+    {
+     "h": "工作",
+     "p": "gōngzuò",
+     "tr": "çalışmak; iş, meslek",
+     "ornek": {
+      "h": "你做什么工作？— 我是老师。",
+      "p": "Nǐ zuò shénme gōngzuò? — Wǒ shì lǎoshī.",
+      "tr": "Ne iş yapıyorsun? — Öğretmenim."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "哪个学生是你的学生？",
+     "p": "Nǎ ge xuésheng shì nǐ de xuésheng?",
+     "tr": "Hangi öğrenci senin öğrencin?"
+    },
+    {
+     "h": "这个学生是我的学生。",
+     "p": "Zhè ge xuésheng shì wǒ de xuésheng.",
+     "tr": "Bu öğrenci benim öğrencim."
+    },
+    {
+     "h": "那个学生不是我的学生。",
+     "p": "Nà ge xuésheng bú shì wǒ de xuésheng.",
+     "tr": "O öğrenci benim öğrencim değil."
+    },
+    {
+     "h": "你有几个弟弟？— 我有一个弟弟。",
+     "p": "Nǐ yǒu jǐ ge dìdi? — Wǒ yǒu yí ge dìdi.",
+     "tr": "Kaç küçük erkek kardeşin var? — Bir tane."
+    },
+    {
+     "h": "你要几个咖啡？— 我要三个咖啡。",
+     "p": "Nǐ yào jǐ ge kāfēi? — Wǒ yào sān ge kāfēi.",
+     "tr": "Kaç kahve istiyorsun? — Üç kahve istiyorum."
+    },
+    {
+     "h": "一个是我的，一个是弟弟的，一个是哥哥的。",
+     "p": "Yí ge shì wǒ de, yí ge shì dìdi de, yí ge shì gēge de.",
+     "tr": "Biri benim, biri kardeşimin, biri ağabeyimin."
+    },
+    {
+     "h": "你们家有几口人？— 我们家有五口人。",
+     "p": "Nǐmen jiā yǒu jǐ kǒu rén? — Wǒmen jiā yǒu wǔ kǒu rén.",
+     "tr": "Ailenizde kaç kişi var? — Ailemiz beş kişi."
+    },
+    {
+     "h": "我有三个姐姐，还有一个哥哥。",
+     "p": "Wǒ yǒu sān ge jiějie, hái yǒu yí ge gēge.",
+     "tr": "Üç ablam, bir de ağabeyim var."
+    },
+    {
+     "h": "我要咖啡，还要水。",
+     "p": "Wǒ yào kāfēi, hái yào shuǐ.",
+     "tr": "Kahve istiyorum, bir de su."
+    },
+    {
+     "h": "你有几个学生？— 我一共有六个学生。",
+     "p": "Nǐ yǒu jǐ ge xuésheng? — Wǒ yígòng yǒu liù ge xuésheng.",
+     "tr": "Kaç öğrencin var? — Toplam altı öğrencim var."
+    },
+    {
+     "h": "你知道他是谁吗？— 当然知道。",
+     "p": "Nǐ zhīdào tā shì shéi ma? — Dāngrán zhīdào.",
+     "tr": "Onun kim olduğunu biliyor musun? — Tabii ki biliyorum."
+    },
+    {
+     "h": "这真好。",
+     "p": "Zhè zhēn hǎo.",
+     "tr": "Bu gerçekten iyi."
+    },
+    {
+     "h": "你做什么？— 我和朋友喝咖啡。",
+     "p": "Nǐ zuò shénme? — Wǒ hé péngyou hē kāfēi.",
+     "tr": "Ne yapıyorsun? — Arkadaşımla kahve içiyorum."
+    },
+    {
+     "h": "你工作吗？— 我工作。",
+     "p": "Nǐ gōngzuò ma? — Wǒ gōngzuò.",
+     "tr": "Çalışıyor musun? — Çalışıyorum."
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "baslik": "Zıtlar, sevmek ve yüzler",
+   "notlar": [
+    "Zıtlar: 多 duō çok × 少 shǎo az · 大 dà büyük × 小 xiǎo küçük.",
+    "几 1-10 arası beklenen sayılar için; daha büyük sayılar için 多少 kullanılır.",
+    "Yüzler: 100 一百 · 101 一百零一 (aradaki boş basamak 零 líng) · 540 五百四十 · 860 八百六十 · 974 九百七十四.",
+    "土耳其 (Türkiye) içindeki 土 toprak demek."
+   ],
+   "kelimeler": [
+    {
+     "h": "多",
+     "p": "duō",
+     "tr": "çok",
+     "not": "Zıttı: 少 shǎo",
+     "ornek": {
+      "h": "我们学院学生很多。",
+      "p": "Wǒmen xuéyuàn xuésheng hěn duō.",
+      "tr": "Fakültemizde çok öğrenci var."
+     }
+    },
+    {
+     "h": "少",
+     "p": "shǎo",
+     "tr": "az",
+     "not": "Zıttı: 多 duō",
+     "ornek": {
+      "h": "我的学生很少。",
+      "p": "Wǒ de xuésheng hěn shǎo.",
+      "tr": "Öğrencilerim az."
+     }
+    },
+    {
+     "h": "大",
+     "p": "dà",
+     "tr": "büyük",
+     "not": "Zıttı: 小 xiǎo",
+     "ornek": {
+      "h": "我们家很大。",
+      "p": "Wǒmen jiā hěn dà.",
+      "tr": "Evimiz büyük."
+     }
+    },
+    {
+     "h": "小",
+     "p": "xiǎo",
+     "tr": "küçük",
+     "not": "Zıttı: 大 dà",
+     "ornek": {
+      "h": "这个照片很小。",
+      "p": "Zhè ge zhàopiàn hěn xiǎo.",
+      "tr": "Bu fotoğraf küçük."
+     }
+    },
+    {
+     "h": "多少",
+     "p": "duōshao",
+     "tr": "kaç? (büyük sayılar için)",
+     "tahta": "duōshǎo",
+     "not": "多 çok + 少 az",
+     "ornek": {
+      "h": "你们学院有多少个学生？",
+      "p": "Nǐmen xuéyuàn yǒu duōshao ge xuésheng?",
+      "tr": "Fakültenizde kaç öğrenci var?"
+     }
+    },
+    {
+     "h": "喜欢",
+     "p": "xǐhuan",
+     "tr": "sevmek, hoşlanmak",
+     "ornek": {
+      "h": "我很喜欢喝土耳其咖啡。",
+      "p": "Wǒ hěn xǐhuan hē Tǔ'ěrqí kāfēi.",
+      "tr": "Türk kahvesi içmeyi çok severim."
+     }
+    },
+    {
+     "h": "外国",
+     "p": "wàiguó",
+     "tr": "yabancı ülke",
+     "ornek": {
+      "h": "你喜欢哪个外国？",
+      "p": "Nǐ xǐhuan nǎ ge wàiguó?",
+      "tr": "Hangi yabancı ülkeyi seviyorsun?"
+     }
+    },
+    {
+     "h": "外国人",
+     "p": "wàiguó rén",
+     "tr": "yabancı (kişi)",
+     "ornek": {
+      "h": "我们学院有很多外国人。",
+      "p": "Wǒmen xuéyuàn yǒu hěn duō wàiguó rén.",
+      "tr": "Fakültemizde çok yabancı var."
+     }
+    },
+    {
+     "h": "百",
+     "p": "bǎi",
+     "tr": "yüz (100)",
+     "ornek": {
+      "h": "一百零一",
+      "p": "yìbǎi líng yī",
+      "tr": "yüz bir (101)"
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "你们学院有多少个学生？— 我们学院有98个学生。",
+     "p": "Nǐmen xuéyuàn yǒu duōshao ge xuésheng? — Wǒmen xuéyuàn yǒu jiǔshíbā ge xuésheng.",
+     "tr": "Fakültenizde kaç öğrenci var? — Fakültemizde 98 öğrenci var."
+    },
+    {
+     "h": "我很喜欢喝土耳其咖啡。",
+     "p": "Wǒ hěn xǐhuan hē Tǔ'ěrqí kāfēi.",
+     "tr": "Türk kahvesi içmeyi çok severim."
+    },
+    {
+     "h": "我喜欢学习汉语。",
+     "p": "Wǒ xǐhuan xuéxí Hànyǔ.",
+     "tr": "Çince öğrenmeyi seviyorum."
+    },
+    {
+     "h": "一百 / 一百零一",
+     "p": "yìbǎi / yìbǎi líng yī",
+     "tr": "100 / 101"
+    },
+    {
+     "h": "五百四十 / 八百六十 / 九百七十四",
+     "p": "wǔbǎi sìshí / bābǎi liùshí / jiǔbǎi qīshísì",
+     "tr": "540 / 860 / 974"
     }
    ]
   }
