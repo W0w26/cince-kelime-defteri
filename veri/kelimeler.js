@@ -2617,6 +2617,623 @@ window.KELIME_VERISI = {
      "tr": "540 / 860 / 974"
     }
    ]
+  },
+  {
+   "no": 14,
+   "baslik": "Yıl, yaş, ay ve hafta",
+   "notlar": [
+    "Yıllar: 去年 geçen sene · 今年 bu sene · 明年 gelecek sene (昨天 / 今天 / 明天 gibi).",
+    "Yaş sorma: 10 yaşından küçüklere 几岁？, büyüklere 多大？ 你今年多大？",
+    "Aylar sayı + 月: 一月 Ocak, 二月 Şubat … 十二月 Aralık.",
+    "Tarih büyükten küçüğe yazılır: 2020年12月18日. Konuşurken gün için 号 kullanılır: 6月18号.",
+    "Haftanın günleri 星期 + sayı: 星期一 Pazartesi … 星期六 Cumartesi; Pazar 星期天 / 星期日.",
+    "上 geçmiş, 下 gelecek: 上个星期 geçen hafta, 下个月 gelecek ay."
+   ],
+   "kelimeler": [
+    {
+     "h": "年",
+     "p": "nián",
+     "tr": "yıl, sene",
+     "not": "Yılı rakam rakam okursun: 二〇二一年",
+     "ornek": {
+      "h": "我2021年学习汉语。",
+      "p": "Wǒ èr líng èr yī nián xuéxí Hànyǔ.",
+      "tr": "2021'de Çince çalıştım."
+     }
+    },
+    {
+     "h": "去年",
+     "p": "qùnián",
+     "tr": "geçen sene",
+     "ornek": {
+      "h": "去年我很忙。",
+      "p": "Qùnián wǒ hěn máng.",
+      "tr": "Geçen sene çok meşguldüm."
+     }
+    },
+    {
+     "h": "今年",
+     "p": "jīnnián",
+     "tr": "bu sene",
+     "ornek": {
+      "h": "你今年多大？",
+      "p": "Nǐ jīnnián duō dà?",
+      "tr": "Bu sene kaç yaşındasın?"
+     }
+    },
+    {
+     "h": "明年",
+     "p": "míngnián",
+     "tr": "gelecek sene",
+     "ornek": {
+      "h": "明年我去中国。",
+      "p": "Míngnián wǒ qù Zhōngguó.",
+      "tr": "Gelecek sene Çin'e gidiyorum."
+     }
+    },
+    {
+     "h": "岁",
+     "p": "suì",
+     "tr": "yaş (… yaşında)",
+     "ornek": {
+      "h": "她今年六岁。",
+      "p": "Tā jīnnián liù suì.",
+      "tr": "O bu sene altı yaşında."
+     }
+    },
+    {
+     "h": "多大",
+     "p": "duō dà",
+     "tr": "kaç yaşında? (10 yaş üstü)",
+     "ornek": {
+      "h": "你今年多大？— 我今年三十四岁。",
+      "p": "Nǐ jīnnián duō dà? — Wǒ jīnnián sānshísì suì.",
+      "tr": "Kaç yaşındasın? — 34 yaşındayım."
+     }
+    },
+    {
+     "h": "月",
+     "p": "yuè",
+     "tr": "ay",
+     "not": "一月 Ocak … 十二月 Aralık",
+     "ornek": {
+      "h": "今天是几月几号？",
+      "p": "Jīntiān shì jǐ yuè jǐ hào?",
+      "tr": "Bugün ayın kaçı?"
+     }
+    },
+    {
+     "h": "日",
+     "p": "rì",
+     "tr": "gün (yazı dilinde tarih)",
+     "not": "Konuşurken 号 hào denir",
+     "ornek": {
+      "h": "2020年12月18日",
+      "p": "èr líng èr líng nián shí'èr yuè shíbā rì",
+      "tr": "18 Aralık 2020"
+     }
+    },
+    {
+     "h": "星期",
+     "p": "xīngqī",
+     "tr": "hafta",
+     "tahta": "xīng qī",
+     "ornek": {
+      "h": "今天是星期几？",
+      "p": "Jīntiān shì xīngqī jǐ?",
+      "tr": "Bugün günlerden ne?"
+     }
+    },
+    {
+     "h": "星期一",
+     "p": "xīngqīyī",
+     "tr": "Pazartesi",
+     "ornek": {
+      "h": "今天是星期一。",
+      "p": "Jīntiān shì xīngqīyī.",
+      "tr": "Bugün Pazartesi."
+     }
+    },
+    {
+     "h": "星期二",
+     "p": "xīngqīèr",
+     "tr": "Salı",
+     "ornek": {
+      "h": "今天是星期二。",
+      "p": "Jīntiān shì xīngqīèr.",
+      "tr": "Bugün Salı."
+     }
+    },
+    {
+     "h": "星期三",
+     "p": "xīngqīsān",
+     "tr": "Çarşamba",
+     "ornek": {
+      "h": "今天是星期三。",
+      "p": "Jīntiān shì xīngqīsān.",
+      "tr": "Bugün Çarşamba."
+     }
+    },
+    {
+     "h": "星期四",
+     "p": "xīngqīsì",
+     "tr": "Perşembe",
+     "ornek": {
+      "h": "今天是星期四。",
+      "p": "Jīntiān shì xīngqīsì.",
+      "tr": "Bugün Perşembe."
+     }
+    },
+    {
+     "h": "星期五",
+     "p": "xīngqīwǔ",
+     "tr": "Cuma",
+     "ornek": {
+      "h": "今天是星期五。",
+      "p": "Jīntiān shì xīngqīwǔ.",
+      "tr": "Bugün Cuma."
+     }
+    },
+    {
+     "h": "星期六",
+     "p": "xīngqīliù",
+     "tr": "Cumartesi",
+     "ornek": {
+      "h": "今天是星期六。",
+      "p": "Jīntiān shì xīngqīliù.",
+      "tr": "Bugün Cumartesi."
+     }
+    },
+    {
+     "h": "星期天",
+     "p": "xīngqītiān",
+     "tr": "Pazar",
+     "not": "星期日 xīngqīrì de denir",
+     "ornek": {
+      "h": "今天是星期天。",
+      "p": "Jīntiān shì xīngqītiān.",
+      "tr": "Bugün Pazar."
+     }
+    },
+    {
+     "h": "上",
+     "p": "shàng",
+     "tr": "üst; geçen, önceki",
+     "ornek": {
+      "h": "上个星期我很忙。",
+      "p": "Shàng ge xīngqī wǒ hěn máng.",
+      "tr": "Geçen hafta çok meşguldüm."
+     }
+    },
+    {
+     "h": "下",
+     "p": "xià",
+     "tr": "alt; gelecek, sonraki",
+     "ornek": {
+      "h": "下个月我去中国。",
+      "p": "Xià ge yuè wǒ qù Zhōngguó.",
+      "tr": "Gelecek ay Çin'e gidiyorum."
+     }
+    },
+    {
+     "h": "马上",
+     "p": "mǎshàng",
+     "tr": "hemen",
+     "ornek": {
+      "h": "我马上来。",
+      "p": "Wǒ mǎshàng lái.",
+      "tr": "Hemen geliyorum."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "她今年几岁？— 她今年六岁。",
+     "p": "Tā jīnnián jǐ suì? — Tā jīnnián liù suì.",
+     "tr": "O bu sene kaç yaşında? — Altı yaşında."
+    },
+    {
+     "h": "你今年多大？— 我今年三十四岁。",
+     "p": "Nǐ jīnnián duō dà? — Wǒ jīnnián sānshísì suì.",
+     "tr": "Bu sene kaç yaşındasın? — 34 yaşındayım."
+    },
+    {
+     "h": "今天是几月几号？— 今天是六月十八号。",
+     "p": "Jīntiān shì jǐ yuè jǐ hào? — Jīntiān shì liù yuè shíbā hào.",
+     "tr": "Bugün ayın kaçı? — Bugün 18 Haziran."
+    },
+    {
+     "h": "今天是星期几？— 今天是星期五。",
+     "p": "Jīntiān shì xīngqī jǐ? — Jīntiān shì xīngqīwǔ.",
+     "tr": "Bugün günlerden ne? — Bugün Cuma."
+    },
+    {
+     "h": "上个星期 / 下个星期",
+     "p": "shàng ge xīngqī / xià ge xīngqī",
+     "tr": "geçen hafta / gelecek hafta"
+    },
+    {
+     "h": "上个月 / 下个月",
+     "p": "shàng ge yuè / xià ge yuè",
+     "tr": "geçen ay / gelecek ay"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "baslik": "Günün bölümleri, ders ve doğum günü",
+   "notlar": [
+    "早上 sabah (05:00-08:30) · 上午 öğleden önce (08:30-11:30) · 中午 öğle (11:30-13:00) · 下午 öğleden sonra (13:00-18:00) · 晚上 akşam (18:00-23:00).",
+    "午 (wǔ, öğle) ile 年 (nián, yıl) birbirine benzer, karıştırma.",
+    "上 / 下 binmek-inmek, başlamak-bitmek: 上课 / 下课, 上车 / 下车.",
+    "Ödev (作业): 每天写日记 — her gün günlük yaz.",
+    "买 mǎi (3. ton) satın almak, 卖 mài (4. ton) satmak: 卖'in üstündeki 十 fazladan para gibi düşünülebilir. Alışverişe gitmek: 我去买东西。"
+   ],
+   "kelimeler": [
+    {
+     "h": "午",
+     "p": "wǔ",
+     "tr": "öğle",
+     "not": "年 ile karıştırma",
+     "ornek": {
+      "h": "中午我在宿舍吃饭。",
+      "p": "Zhōngwǔ wǒ zài sùshè chīfàn.",
+      "tr": "Öğlen yurtta yemek yerim."
+     }
+    },
+    {
+     "h": "早上",
+     "p": "zǎoshang",
+     "tr": "sabah",
+     "tahta": "zǎo shang",
+     "ornek": {
+      "h": "早上好！",
+      "p": "Zǎoshang hǎo!",
+      "tr": "Günaydın!"
+     }
+    },
+    {
+     "h": "早安",
+     "p": "zǎo'ān",
+     "tr": "günaydın",
+     "not": "Kısaca 早！ de denir",
+     "ornek": {
+      "h": "早安！",
+      "p": "Zǎo'ān!",
+      "tr": "Günaydın!"
+     }
+    },
+    {
+     "h": "上午",
+     "p": "shàngwǔ",
+     "tr": "öğleden önce",
+     "tahta": "shàng wǔ",
+     "ornek": {
+      "h": "我上午有课。",
+      "p": "Wǒ shàngwǔ yǒu kè.",
+      "tr": "Öğleden önce dersim var."
+     }
+    },
+    {
+     "h": "中午",
+     "p": "zhōngwǔ",
+     "tr": "öğle, öğlen",
+     "ornek": {
+      "h": "中午我在宿舍吃饭。",
+      "p": "Zhōngwǔ wǒ zài sùshè chīfàn.",
+      "tr": "Öğlen yurtta yemek yerim."
+     }
+    },
+    {
+     "h": "下午",
+     "p": "xiàwǔ",
+     "tr": "öğleden sonra",
+     "ornek": {
+      "h": "下午我们去打球。",
+      "p": "Xiàwǔ wǒmen qù dǎ qiú.",
+      "tr": "Öğleden sonra top oynamaya gidiyoruz."
+     }
+    },
+    {
+     "h": "晚上",
+     "p": "wǎnshang",
+     "tr": "akşam",
+     "tahta": "wǎn shang",
+     "ornek": {
+      "h": "晚上我听音乐。",
+      "p": "Wǎnshang wǒ tīng yīnyuè.",
+      "tr": "Akşam müzik dinlerim."
+     }
+    },
+    {
+     "h": "晚安",
+     "p": "wǎn'ān",
+     "tr": "iyi geceler",
+     "ornek": {
+      "h": "老师，晚安！",
+      "p": "Lǎoshī, wǎn'ān!",
+      "tr": "İyi geceler hocam!"
+     }
+    },
+    {
+     "h": "课",
+     "p": "kè",
+     "tr": "ders",
+     "ornek": {
+      "h": "你今天有课吗？",
+      "p": "Nǐ jīntiān yǒu kè ma?",
+      "tr": "Bugün dersin var mı?"
+     }
+    },
+    {
+     "h": "上课",
+     "p": "shàngkè",
+     "tr": "derse başlamak, derse girmek",
+     "ornek": {
+      "h": "我们八点上课。",
+      "p": "Wǒmen bā diǎn shàngkè.",
+      "tr": "Saat sekizde derse giriyoruz."
+     }
+    },
+    {
+     "h": "下课",
+     "p": "xiàkè",
+     "tr": "dersin bitmesi",
+     "ornek": {
+      "h": "下课了！",
+      "p": "Xiàkè le!",
+      "tr": "Ders bitti!"
+     }
+    },
+    {
+     "h": "有课",
+     "p": "yǒu kè",
+     "tr": "dersi olmak",
+     "ornek": {
+      "h": "我明天没有课。",
+      "p": "Wǒ míngtiān méiyǒu kè.",
+      "tr": "Yarın dersim yok."
+     }
+    },
+    {
+     "h": "上车",
+     "p": "shàngchē",
+     "tr": "(araca) binmek",
+     "ornek": {
+      "h": "请上车。",
+      "p": "Qǐng shàngchē.",
+      "tr": "Buyurun, binin."
+     }
+    },
+    {
+     "h": "下车",
+     "p": "xiàchē",
+     "tr": "(araçtan) inmek",
+     "ornek": {
+      "h": "我在这儿下车。",
+      "p": "Wǒ zài zhèr xiàchē.",
+      "tr": "Burada iniyorum."
+     }
+    },
+    {
+     "h": "生日",
+     "p": "shēngrì",
+     "tr": "doğum günü",
+     "tahta": "shēng rì",
+     "ornek": {
+      "h": "你的生日是哪天？",
+      "p": "Nǐ de shēngrì shì nǎ tiān?",
+      "tr": "Doğum günün hangi gün?"
+     }
+    },
+    {
+     "h": "出生",
+     "p": "chūshēng",
+     "tr": "doğmak",
+     "tahta": "chū shēng",
+     "not": "出 çıkmak + 生 doğmak",
+     "ornek": {
+      "h": "我1986年出生。",
+      "p": "Wǒ yī jiǔ bā liù nián chūshēng.",
+      "tr": "1986'da doğdum."
+     }
+    },
+    {
+     "h": "每天",
+     "p": "měitiān",
+     "tr": "her gün",
+     "ornek": {
+      "h": "我每天学习汉语。",
+      "p": "Wǒ měitiān xuéxí Hànyǔ.",
+      "tr": "Her gün Çince çalışıyorum."
+     }
+    },
+    {
+     "h": "写",
+     "p": "xiě",
+     "tr": "yazmak",
+     "ornek": {
+      "h": "每天写日记。",
+      "p": "Měitiān xiě rìjì.",
+      "tr": "Her gün günlük yaz."
+     }
+    },
+    {
+     "h": "日记",
+     "p": "rìjì",
+     "tr": "günlük (defter)",
+     "ornek": {
+      "h": "每天写日记。",
+      "p": "Měitiān xiě rìjì.",
+      "tr": "Her gün günlük yaz."
+     }
+    },
+    {
+     "h": "作业",
+     "p": "zuòyè",
+     "tr": "ödev",
+     "ornek": {
+      "h": "今天的作业是什么？",
+      "p": "Jīntiān de zuòyè shì shénme?",
+      "tr": "Bugünün ödevi ne?"
+     }
+    },
+    {
+     "h": "买",
+     "p": "mǎi",
+     "tr": "satın almak",
+     "not": "Zıttı: 卖 mài",
+     "ornek": {
+      "h": "我去买咖啡。",
+      "p": "Wǒ qù mǎi kāfēi.",
+      "tr": "Kahve almaya gidiyorum."
+     }
+    },
+    {
+     "h": "卖",
+     "p": "mài",
+     "tr": "satmak",
+     "not": "买'in üstüne 十 eklenmiş hali",
+     "ornek": {
+      "h": "他卖咖啡。",
+      "p": "Tā mài kāfēi.",
+      "tr": "O kahve satıyor."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "早上好！ / 早！ / 早安！",
+     "p": "Zǎoshang hǎo! / Zǎo! / Zǎo'ān!",
+     "tr": "Günaydın!"
+    },
+    {
+     "h": "晚安！",
+     "p": "Wǎn'ān!",
+     "tr": "İyi geceler!"
+    },
+    {
+     "h": "你的生日是哪天？— 我的生日是七月二十六号。",
+     "p": "Nǐ de shēngrì shì nǎ tiān? — Wǒ de shēngrì shì qī yuè èrshíliù hào.",
+     "tr": "Doğum günün hangi gün? — 26 Temmuz."
+    },
+    {
+     "h": "你哪年出生？— 我1986年出生。",
+     "p": "Nǐ nǎ nián chūshēng? — Wǒ yī jiǔ bā liù nián chūshēng.",
+     "tr": "Hangi yıl doğdun? — 1986'da doğdum."
+    },
+    {
+     "h": "你在哪儿出生？— 我在İzmir出生。",
+     "p": "Nǐ zài nǎr chūshēng? — Wǒ zài İzmir chūshēng.",
+     "tr": "Nerede doğdun? — İzmir'de doğdum."
+    },
+    {
+     "h": "作业：每天写日记。",
+     "p": "Zuòyè: měitiān xiě rìjì.",
+     "tr": "Ödev: her gün günlük yaz."
+    },
+    {
+     "h": "我去买东西。",
+     "p": "Wǒ qù mǎi dōngxi.",
+     "tr": "Alışverişe gidiyorum.",
+     "not": "Tahtada 我去买卖 yazılı; 买卖 mǎimai 'ticaret' demek, alışveriş için 买东西 denir"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "baslik": "Kutlama, güzel ve hayvanlar",
+   "notlar": [
+    "祝 + kişi + dilek: 祝你生日快乐！ Doğum günün kutlu olsun!",
+    "猫 ve 狗 harflerinin solunda hayvan radikali var (犭 / 豸): hayvan adlarında sık görülür."
+   ],
+   "kelimeler": [
+    {
+     "h": "快乐",
+     "p": "kuàilè",
+     "tr": "mutlu, neşeli",
+     "tahta": "kuài lè",
+     "ornek": {
+      "h": "生日快乐！",
+      "p": "Shēngrì kuàilè!",
+      "tr": "Doğum günün kutlu olsun!"
+     }
+    },
+    {
+     "h": "祝",
+     "p": "zhù",
+     "tr": "dilemek",
+     "ornek": {
+      "h": "祝你生日快乐！",
+      "p": "Zhù nǐ shēngrì kuàilè!",
+      "tr": "Doğum günün kutlu olsun!"
+     }
+    },
+    {
+     "h": "漂亮",
+     "p": "piàoliang",
+     "tr": "güzel, hoş",
+     "ornek": {
+      "h": "我们老师的猫很漂亮。",
+      "p": "Wǒmen lǎoshī de māo hěn piàoliang.",
+      "tr": "Öğretmenimizin kedisi çok güzel."
+     }
+    },
+    {
+     "h": "美",
+     "p": "měi",
+     "tr": "güzel",
+     "ornek": {
+      "h": "土耳其很美。",
+      "p": "Tǔ'ěrqí hěn měi.",
+      "tr": "Türkiye çok güzel."
+     }
+    },
+    {
+     "h": "猫",
+     "p": "māo",
+     "tr": "kedi",
+     "not": "Hayvan radikali 犭",
+     "ornek": {
+      "h": "我们老师的猫很漂亮。",
+      "p": "Wǒmen lǎoshī de māo hěn piàoliang.",
+      "tr": "Öğretmenimizin kedisi çok güzel."
+     }
+    },
+    {
+     "h": "狗",
+     "p": "gǒu",
+     "tr": "köpek",
+     "not": "Hayvan radikali 犭",
+     "ornek": {
+      "h": "你有狗吗？",
+      "p": "Nǐ yǒu gǒu ma?",
+      "tr": "Köpeğin var mı?"
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "生日快乐！",
+     "p": "Shēngrì kuàilè!",
+     "tr": "Doğum günün kutlu olsun!"
+    },
+    {
+     "h": "祝你生日快乐！",
+     "p": "Zhù nǐ shēngrì kuàilè!",
+     "tr": "Doğum günün kutlu olsun!"
+    },
+    {
+     "h": "祝你工作快乐！",
+     "p": "Zhù nǐ gōngzuò kuàilè!",
+     "tr": "İşinde mutlu ol! (İyi çalışmalar!)"
+    },
+    {
+     "h": "我们老师的猫很漂亮。",
+     "p": "Wǒmen lǎoshī de māo hěn piàoliang.",
+     "tr": "Öğretmenimizin kedisi çok güzel."
+    }
+   ]
   }
  ]
 };
