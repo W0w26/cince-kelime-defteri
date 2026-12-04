@@ -3233,6 +3233,534 @@
      "tr": "Öğretmenimizin kedisi çok güzel."
     }
    ]
+  },
+  {
+   "no": 17,
+   "baslik": "Alışveriş, sıklık ve birlikte (Ünite 10)",
+   "notlar": [
+    "Sıklık zarfı özneden sonra, fiilden önce gelir: Özne + 常常 + fiil.",
+    "常常 olumsuzda tek kullanılır: 不常 (不常常 denmez).",
+    "跟 + kişi + 一起 + fiil: 我跟你一起去。 Seninle birlikte giderim. (和 de aynı şekilde kullanılır.)",
+    "本 kitaplar için ölçü kelimesi (个 gibi): 一本书."
+   ],
+   "kelimeler": [
+    {
+     "h": "光盘",
+     "p": "guāngpán",
+     "tr": "CD",
+     "tahta": "guāng pán",
+     "not": "Kelimesi kelimesine: parlak tabak",
+     "ornek": {
+      "h": "我在这儿买一张光盘。",
+      "p": "Wǒ zài zhèr mǎi yì zhāng guāngpán.",
+      "tr": "Burada bir CD alıyorum."
+     }
+    },
+    {
+     "h": "盘子",
+     "p": "pánzi",
+     "tr": "tabak",
+     "ornek": {
+      "h": "这个盘子很漂亮。",
+      "p": "Zhège pánzi hěn piàoliang.",
+      "tr": "Bu tabak çok güzel."
+     }
+    },
+    {
+     "h": "看书",
+     "p": "kàn shū",
+     "tr": "kitap okumak",
+     "ornek": {
+      "h": "我喜欢看书，听音乐。",
+      "p": "Wǒ xǐhuan kàn shū, tīng yīnyuè.",
+      "tr": "Kitap okumayı, müzik dinlemeyi severim."
+     }
+    },
+    {
+     "h": "商场",
+     "p": "shāngchǎng",
+     "tr": "AVM, alışveriş merkezi",
+     "tahta": "shāng chǎng",
+     "ornek": {
+      "h": "我们去商场，好吗？",
+      "p": "Wǒmen qù shāngchǎng, hǎo ma?",
+      "tr": "AVM'ye gidelim mi?"
+     }
+    },
+    {
+     "h": "商店",
+     "p": "shāngdiàn",
+     "tr": "mağaza, dükkân",
+     "ornek": {
+      "h": "这个商店的东西很便宜。",
+      "p": "Zhège shāngdiàn de dōngxi hěn piányi.",
+      "tr": "Bu dükkânın eşyaları çok ucuz."
+     }
+    },
+    {
+     "h": "常常",
+     "p": "chángcháng",
+     "tr": "sık sık",
+     "tahta": "cháng cháng",
+     "not": "Olumsuzu: 不常",
+     "ornek": {
+      "h": "你常常去商场吗？",
+      "p": "Nǐ chángcháng qù shāngchǎng ma?",
+      "tr": "Sık sık AVM'ye gider misin?"
+     }
+    },
+    {
+     "h": "跟",
+     "p": "gēn",
+     "tr": "ile",
+     "ornek": {
+      "h": "我跟你一起去。",
+      "p": "Wǒ gēn nǐ yìqǐ qù.",
+      "tr": "Seninle birlikte giderim."
+     }
+    },
+    {
+     "h": "一起",
+     "p": "yìqǐ",
+     "tr": "birlikte",
+     "not": "Sözlük biçimi yīqǐ; 起 (3. ton) önünde 一 yì okunur",
+     "ornek": {
+      "h": "我们一起去。",
+      "p": "Wǒmen yìqǐ qù.",
+      "tr": "Birlikte gidelim."
+     }
+    },
+    {
+     "h": "有名",
+     "p": "yǒumíng",
+     "tr": "ünlü, meşhur",
+     "tahta": "yǒu míng",
+     "not": "Kelimesi kelimesine: isim sahibi",
+     "ornek": {
+      "h": "在土耳其Tarkan很有名。",
+      "p": "Zài Tǔ'ěrqí Tarkan hěn yǒumíng.",
+      "tr": "Türkiye'de Tarkan çok ünlü."
+     }
+    },
+    {
+     "h": "再来",
+     "p": "zài lái",
+     "tr": "bir daha (gel)",
+     "ornek": {
+      "h": "欢迎再来！",
+      "p": "Huānyíng zài lái!",
+      "tr": "Yine bekleriz!"
+     }
+    },
+    {
+     "h": "报纸",
+     "p": "bàozhǐ",
+     "tr": "gazete",
+     "tahta": "bào zhǐ",
+     "ornek": {
+      "h": "我爸爸很喜欢看报纸。",
+      "p": "Wǒ bàba hěn xǐhuan kàn bàozhǐ.",
+      "tr": "Babam gazete okumayı çok sever."
+     }
+    },
+    {
+     "h": "本子",
+     "p": "běnzi",
+     "tr": "defter",
+     "ornek": {
+      "h": "这是我的本子。",
+      "p": "Zhè shì wǒ de běnzi.",
+      "tr": "Bu benim defterim."
+     }
+    },
+    {
+     "h": "本",
+     "p": "běn",
+     "tr": "(kitap için ölçü kelimesi)",
+     "ornek": {
+      "h": "老师买了一本中文书。",
+      "p": "Lǎoshī mǎi le yì běn Zhōngwén shū.",
+      "tr": "Öğretmen bir Çince kitap aldı."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "你在这儿买什么？",
+     "p": "Nǐ zài zhèr mǎi shénme?",
+     "tr": "Burada ne alıyorsun?"
+    },
+    {
+     "h": "我在这儿买一张光盘。",
+     "p": "Wǒ zài zhèr mǎi yì zhāng guāngpán.",
+     "tr": "Burada bir CD alıyorum."
+    },
+    {
+     "h": "你喜欢做什么？",
+     "p": "Nǐ xǐhuan zuò shénme?",
+     "tr": "Ne yapmayı seversin?"
+    },
+    {
+     "h": "我喜欢看书，听音乐。",
+     "p": "Wǒ xǐhuan kàn shū, tīng yīnyuè.",
+     "tr": "Kitap okumayı, müzik dinlemeyi severim."
+    },
+    {
+     "h": "我们去商场，好吗？",
+     "p": "Wǒmen qù shāngchǎng, hǎo ma?",
+     "tr": "AVM'ye gidelim mi?"
+    },
+    {
+     "h": "好啊！",
+     "p": "Hǎo a!",
+     "tr": "Olur!"
+    },
+    {
+     "h": "你常常去商场吗？",
+     "p": "Nǐ chángcháng qù shāngchǎng ma?",
+     "tr": "Sık sık AVM'ye gider misin?"
+    },
+    {
+     "h": "我常常去。",
+     "p": "Wǒ chángcháng qù.",
+     "tr": "Sık sık giderim."
+    },
+    {
+     "h": "不常去。",
+     "p": "Bù cháng qù.",
+     "tr": "Sık gitmem."
+    },
+    {
+     "h": "老师跟我",
+     "p": "lǎoshī gēn wǒ",
+     "tr": "öğretmen benimle"
+    },
+    {
+     "h": "我和你一起去。",
+     "p": "Wǒ hé nǐ yìqǐ qù.",
+     "tr": "Seninle birlikte giderim."
+    },
+    {
+     "h": "在土耳其谁很有名？",
+     "p": "Zài Tǔ'ěrqí shéi hěn yǒumíng?",
+     "tr": "Türkiye'de kim çok ünlü?"
+    },
+    {
+     "h": "你们有没有今天的报纸？",
+     "p": "Nǐmen yǒu méiyǒu jīntiān de bàozhǐ?",
+     "tr": "Bugünün gazetesi var mı?"
+    },
+    {
+     "h": "有。",
+     "p": "Yǒu.",
+     "tr": "Var."
+    },
+    {
+     "h": "这本书不是我的，是老师的。",
+     "p": "Zhè běn shū bú shì wǒ de, shì lǎoshī de.",
+     "tr": "Bu kitap benim değil, öğretmenin."
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "baslik": "Meyveler, nasıl? ve para (Ünite 10)",
+   "notlar": [
+    "怎么样？ nasıl? Cevap sıfatla verilir: 天气怎么样？ 天气很好。",
+    "怎么 + fiil: nasıl yapılır/okunur/söylenir? 这个汉字怎么读？",
+    "元 etiketlerde yazan para birimi; konuşmada 块 denir. 1 元 = 10 毛 = 100 分.",
+    "3.8元 = 三块八毛 · 2.75元 = 两块七毛五分",
+    "斤 = yarım kilo (500 g): 8元/斤 yarım kilosu 8 yuan."
+   ],
+   "kelimeler": [
+    {
+     "h": "香蕉",
+     "p": "xiāngjiāo",
+     "tr": "muz",
+     "ornek": {
+      "h": "我喜欢吃香蕉。",
+      "p": "Wǒ xǐhuan chī xiāngjiāo.",
+      "tr": "Muz yemeyi severim."
+     }
+    },
+    {
+     "h": "苹果",
+     "p": "píngguǒ",
+     "tr": "elma",
+     "ornek": {
+      "h": "苹果多少钱一斤？",
+      "p": "Píngguǒ duōshao qián yì jīn?",
+      "tr": "Elmanın yarım kilosu kaç para?"
+     }
+    },
+    {
+     "h": "葡萄",
+     "p": "pútao",
+     "tr": "üzüm",
+     "ornek": {
+      "h": "这个葡萄很好吃。",
+      "p": "Zhège pútao hěn hǎochī.",
+      "tr": "Bu üzüm çok lezzetli."
+     }
+    },
+    {
+     "h": "西瓜",
+     "p": "xīguā",
+     "tr": "karpuz",
+     "ornek": {
+      "h": "西瓜很便宜。",
+      "p": "Xīguā hěn piányi.",
+      "tr": "Karpuz çok ucuz."
+     }
+    },
+    {
+     "h": "怎么",
+     "p": "zěnme",
+     "tr": "nasıl (+ fiil)",
+     "ornek": {
+      "h": "老师，这个汉字怎么读？",
+      "p": "Lǎoshī, zhège Hànzì zěnme dú?",
+      "tr": "Hocam, bu Hanzi nasıl okunur?"
+     }
+    },
+    {
+     "h": "读",
+     "p": "dú",
+     "tr": "okumak (sesli)",
+     "ornek": {
+      "h": "老师，这个汉字怎么读？",
+      "p": "Lǎoshī, zhège Hànzì zěnme dú?",
+      "tr": "Hocam, bu Hanzi nasıl okunur?"
+     }
+    },
+    {
+     "h": "容易",
+     "p": "róngyì",
+     "tr": "kolay",
+     "tahta": "róng yì",
+     "ornek": {
+      "h": "不太难，很容易。",
+      "p": "Bú tài nán, hěn róngyì.",
+      "tr": "Çok zor değil, çok kolay."
+     }
+    },
+    {
+     "h": "难",
+     "p": "nán",
+     "tr": "zor",
+     "ornek": {
+      "h": "你说，汉语难不难？",
+      "p": "Nǐ shuō, Hànyǔ nán bu nán?",
+      "tr": "Sence Çince zor mu?"
+     }
+    },
+    {
+     "h": "贵",
+     "p": "guì",
+     "tr": "pahalı",
+     "ornek": {
+      "h": "我买的书太贵了。",
+      "p": "Wǒ mǎi de shū tài guì le.",
+      "tr": "Benim aldığım kitap çok pahalı."
+     }
+    },
+    {
+     "h": "便宜",
+     "p": "piányi",
+     "tr": "ucuz",
+     "tahta": "piányí",
+     "ornek": {
+      "h": "他买的书很便宜。",
+      "p": "Tā mǎi de shū hěn piányi.",
+      "tr": "Onun aldığı kitap çok ucuz."
+     }
+    },
+    {
+     "h": "送",
+     "p": "sòng",
+     "tr": "hediye etmek",
+     "ornek": {
+      "h": "你喜欢，我送你。",
+      "p": "Nǐ xǐhuan, wǒ sòng nǐ.",
+      "tr": "Sevdiysen senin olsun."
+     }
+    },
+    {
+     "h": "给",
+     "p": "gěi",
+     "tr": "vermek",
+     "not": "İpek radikali 纟",
+     "ornek": {
+      "h": "老师给我一本书。",
+      "p": "Lǎoshī gěi wǒ yì běn shū.",
+      "tr": "Öğretmen bana bir kitap verdi."
+     }
+    },
+    {
+     "h": "钱",
+     "p": "qián",
+     "tr": "para",
+     "not": "Metal radikali 钅",
+     "ornek": {
+      "h": "我没有钱。",
+      "p": "Wǒ méiyǒu qián.",
+      "tr": "Hiç param yok."
+     }
+    },
+    {
+     "h": "多少钱",
+     "p": "duōshao qián",
+     "tr": "kaç para?",
+     "tahta": "duō shǎo qián",
+     "ornek": {
+      "h": "这个多少钱？",
+      "p": "Zhège duōshao qián?",
+      "tr": "Bu kaç para?"
+     }
+    },
+    {
+     "h": "找",
+     "p": "zhǎo",
+     "tr": "aramak, bulmak; para üstü vermek",
+     "ornek": {
+      "h": "你找什么？",
+      "p": "Nǐ zhǎo shénme?",
+      "tr": "Ne arıyorsun?"
+     }
+    },
+    {
+     "h": "找钱",
+     "p": "zhǎo qián",
+     "tr": "para üstü vermek",
+     "ornek": {
+      "h": "我找钱。",
+      "p": "Wǒ zhǎo qián.",
+      "tr": "Para üstünü vereyim."
+     }
+    },
+    {
+     "h": "元",
+     "p": "yuán",
+     "tr": "yuan (yazılı para birimi)",
+     "ornek": {
+      "h": "这本书二十元。",
+      "p": "Zhè běn shū èrshí yuán.",
+      "tr": "Bu kitap 20 yuan."
+     }
+    },
+    {
+     "h": "块",
+     "p": "kuài",
+     "tr": "yuan (konuşmada, 'lira' gibi)",
+     "ornek": {
+      "h": "十块。",
+      "p": "Shí kuài.",
+      "tr": "On yuan."
+     }
+    },
+    {
+     "h": "毛",
+     "p": "máo",
+     "tr": "onda bir yuan ('kuruş' gibi)",
+     "ornek": {
+      "h": "三块八毛。",
+      "p": "Sān kuài bā máo.",
+      "tr": "3,8 yuan."
+     }
+    },
+    {
+     "h": "分",
+     "p": "fēn",
+     "tr": "yüzde bir yuan (metelik)",
+     "ornek": {
+      "h": "两块七毛五分。",
+      "p": "Liǎng kuài qī máo wǔ fēn.",
+      "tr": "2,75 yuan."
+     }
+    },
+    {
+     "h": "斤",
+     "p": "jīn",
+     "tr": "yarım kilo (500 g)",
+     "ornek": {
+      "h": "香蕉八块一斤。",
+      "p": "Xiāngjiāo bā kuài yì jīn.",
+      "tr": "Muzun yarım kilosu 8 yuan."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "天气怎么样？",
+     "p": "Tiānqì zěnmeyàng?",
+     "tr": "Hava nasıl?"
+    },
+    {
+     "h": "天气很好。",
+     "p": "Tiānqì hěn hǎo.",
+     "tr": "Hava çok güzel."
+    },
+    {
+     "h": "这个咖啡怎么喝？",
+     "p": "Zhège kāfēi zěnme hē?",
+     "tr": "Bu kahve nasıl içilir?"
+    },
+    {
+     "h": "你说，汉语难不难？",
+     "p": "Nǐ shuō, Hànyǔ nán bu nán?",
+     "tr": "Sence Çince zor mu?"
+    },
+    {
+     "h": "不太难，很容易。",
+     "p": "Bú tài nán, hěn róngyì.",
+     "tr": "Çok zor değil, çok kolay."
+    },
+    {
+     "h": "他买的书很便宜，我买的太贵了。",
+     "p": "Tā mǎi de shū hěn piányi, wǒ mǎi de tài guì le.",
+     "tr": "Onun aldığı kitap çok ucuz, benim aldığım çok pahalı."
+    },
+    {
+     "h": "老师送我一本书了。",
+     "p": "Lǎoshī sòng wǒ yì běn shū le.",
+     "tr": "Hoca bana bir kitap hediye etti."
+    },
+    {
+     "h": "你的这本书很好啊！",
+     "p": "Nǐ de zhè běn shū hěn hǎo a!",
+     "tr": "Senin bu kitabın çok güzelmiş!"
+    },
+    {
+     "h": "你喜欢，我送你。",
+     "p": "Nǐ xǐhuan, wǒ sòng nǐ.",
+     "tr": "Sevdiysen senin olsun."
+    },
+    {
+     "h": "妈妈给她土耳其咖啡。",
+     "p": "Māma gěi tā Tǔ'ěrqí kāfēi.",
+     "tr": "Annem ona Türk kahvesi verdi."
+    },
+    {
+     "h": "爸爸给我钱了。",
+     "p": "Bàba gěi wǒ qián le.",
+     "tr": "Babam bana para verdi."
+    },
+    {
+     "h": "多少钱？",
+     "p": "Duōshao qián?",
+     "tr": "Kaç para?"
+    },
+    {
+     "h": "我找我的名片。",
+     "p": "Wǒ zhǎo wǒ de míngpiàn.",
+     "tr": "Kartvizitimi arıyorum."
+    },
+    {
+     "h": "8元/斤",
+     "p": "bā yuán yì jīn",
+     "tr": "yarım kilosu 8 yuan"
+    }
+   ]
   }
  ]
 }
