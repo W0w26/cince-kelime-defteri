@@ -3761,6 +3761,436 @@
      "tr": "yarım kilosu 8 yuan"
     }
    ]
+  },
+  {
+   "no": 19,
+   "baslik": "Yapabilmek: 会 ve 能, biraz (Ünite 11)",
+   "notlar": [
+    "会: öğrenilmiş yetenek (dil, araba, yemek). Özne + 会 + fiil + nesne. Soru: 你会说汉语吗？ / 你会不会说汉语？ Olumsuz: 不会.",
+    "能: aslında yapabildiğin bir şeyi o an yapıp yapamaman (uygun musun?). 你现在能不能做饭？ 对不起，现在不能。",
+    "一点儿: nesneyle 'biraz'. Özne + fiil + 一点儿 + nesne: 我会说一点儿汉语。",
+    "有点儿: sıfatla 'biraz', çoğunlukla şikâyet/memnuniyetsizlik: 我有点儿忙。"
+   ],
+   "kelimeler": [
+    {
+     "h": "会",
+     "p": "huì",
+     "tr": "-ebilmek (öğrenilmiş yetenek)",
+     "ornek": {
+      "h": "你会说汉语吗？",
+      "p": "Nǐ huì shuō Hànyǔ ma?",
+      "tr": "Çince konuşabiliyor musun?"
+     }
+    },
+    {
+     "h": "能",
+     "p": "néng",
+     "tr": "-ebilmek (o an için, uygun olmak)",
+     "ornek": {
+      "h": "你现在能不能做饭？",
+      "p": "Nǐ xiànzài néng bu néng zuò fàn?",
+      "tr": "Şimdi yemek yapabilir misin?"
+     }
+    },
+    {
+     "h": "现在",
+     "p": "xiànzài",
+     "tr": "şimdi",
+     "ornek": {
+      "h": "现在几点？",
+      "p": "Xiànzài jǐ diǎn?",
+      "tr": "Şimdi saat kaç?"
+     }
+    },
+    {
+     "h": "唱歌",
+     "p": "chàng gē",
+     "tr": "şarkı söylemek",
+     "ornek": {
+      "h": "你喜欢唱歌吗？",
+      "p": "Nǐ xǐhuan chàng gē ma?",
+      "tr": "Şarkı söylemeyi sever misin?"
+     }
+    },
+    {
+     "h": "歌手",
+     "p": "gēshǒu",
+     "tr": "şarkıcı",
+     "ornek": {
+      "h": "Tarkan是有名的歌手。",
+      "p": "Tarkan shì yǒumíng de gēshǒu.",
+      "tr": "Tarkan ünlü bir şarkıcı."
+     }
+    },
+    {
+     "h": "跳舞",
+     "p": "tiào wǔ",
+     "tr": "dans etmek",
+     "ornek": {
+      "h": "我妹妹很喜欢跳舞。",
+      "p": "Wǒ mèimei hěn xǐhuan tiào wǔ.",
+      "tr": "Kız kardeşim dans etmeyi çok sever."
+     }
+    },
+    {
+     "h": "一点儿",
+     "p": "yìdiǎnr",
+     "tr": "biraz (nesneyle)",
+     "not": "Fiil + 一点儿 + nesne. Sözlük biçimi yīdiǎnr; 点 önünde 一 yì okunur",
+     "ornek": {
+      "h": "我会说一点儿汉语。",
+      "p": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+      "tr": "Biraz Çince konuşabiliyorum."
+     }
+    },
+    {
+     "h": "有点儿",
+     "p": "yǒudiǎnr",
+     "tr": "biraz (sıfatla, şikâyet)",
+     "ornek": {
+      "h": "今天天气有点儿冷。",
+      "p": "Jīntiān tiānqì yǒudiǎnr lěng.",
+      "tr": "Bugün hava biraz soğuk."
+     }
+    },
+    {
+     "h": "冷",
+     "p": "lěng",
+     "tr": "soğuk",
+     "ornek": {
+      "h": "今天天气有点儿冷。",
+      "p": "Jīntiān tiānqì yǒudiǎnr lěng.",
+      "tr": "Bugün hava biraz soğuk."
+     }
+    },
+    {
+     "h": "热",
+     "p": "rè",
+     "tr": "sıcak",
+     "ornek": {
+      "h": "今天很热。",
+      "p": "Jīntiān hěn rè.",
+      "tr": "Bugün çok sıcak."
+     }
+    },
+    {
+     "h": "饿",
+     "p": "è",
+     "tr": "aç",
+     "not": "Yemek radikali 饣 (饭 gibi)",
+     "ornek": {
+      "h": "我有点儿饿了。",
+      "p": "Wǒ yǒudiǎnr è le.",
+      "tr": "Biraz acıktım."
+     }
+    },
+    {
+     "h": "可是",
+     "p": "kěshì",
+     "tr": "ama",
+     "ornek": {
+      "h": "我会开车，可是今天不能开。",
+      "p": "Wǒ huì kāi chē, kěshì jīntiān bù néng kāi.",
+      "tr": "Araba sürebiliyorum ama bugün süremem."
+     }
+    },
+    {
+     "h": "想",
+     "p": "xiǎng",
+     "tr": "istemek",
+     "ornek": {
+      "h": "我想去中国。",
+      "p": "Wǒ xiǎng qù Zhōngguó.",
+      "tr": "Çin'e gitmek istiyorum."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "你会不会说汉语？",
+     "p": "Nǐ huì bu huì shuō Hànyǔ?",
+     "tr": "Çince konuşabiliyor musun?"
+    },
+    {
+     "h": "我会说汉语。",
+     "p": "Wǒ huì shuō Hànyǔ.",
+     "tr": "Çince konuşabiliyorum."
+    },
+    {
+     "h": "我不会说汉语。",
+     "p": "Wǒ bú huì shuō Hànyǔ.",
+     "tr": "Çince konuşamıyorum."
+    },
+    {
+     "h": "你会做饭吗？",
+     "p": "Nǐ huì zuò fàn ma?",
+     "tr": "Yemek yapmayı bilir misin?"
+    },
+    {
+     "h": "我会。",
+     "p": "Wǒ huì.",
+     "tr": "Bilirim."
+    },
+    {
+     "h": "对不起，现在不能，我太忙了，没有时间。",
+     "p": "Duìbuqǐ, xiànzài bù néng, wǒ tài máng le, méiyǒu shíjiān.",
+     "tr": "Kusura bakma, şimdi yapamam, çok meşgulüm, vaktim yok."
+    },
+    {
+     "h": "你会不会开车？",
+     "p": "Nǐ huì bu huì kāi chē?",
+     "tr": "Araba kullanabiliyor musun?"
+    },
+    {
+     "h": "今天晚上你能开吗？",
+     "p": "Jīntiān wǎnshang nǐ néng kāi ma?",
+     "tr": "Bu akşam sürebilir misin?"
+    },
+    {
+     "h": "不能。今天我喝多了。",
+     "p": "Bù néng. Jīntiān wǒ hē duō le.",
+     "tr": "Süremem. Bugün çok içtim."
+    },
+    {
+     "h": "我能做一点儿饭。",
+     "p": "Wǒ néng zuò yìdiǎnr fàn.",
+     "tr": "Biraz yemek yapabilirim."
+    },
+    {
+     "h": "我去买一点儿苹果。",
+     "p": "Wǒ qù mǎi yìdiǎnr píngguǒ.",
+     "tr": "Biraz elma almaya gidiyorum."
+    },
+    {
+     "h": "我要一点儿咖啡。",
+     "p": "Wǒ yào yìdiǎnr kāfēi.",
+     "tr": "Biraz kahve istiyorum."
+    },
+    {
+     "h": "我要看一点儿中文书。",
+     "p": "Wǒ yào kàn yìdiǎnr Zhōngwén shū.",
+     "tr": "Biraz Çince kitap okuyacağım."
+    },
+    {
+     "h": "我有点儿忙。",
+     "p": "Wǒ yǒudiǎnr máng.",
+     "tr": "Biraz meşgulüm."
+    },
+    {
+     "h": "你妈妈会做饭吗？爸爸呢？",
+     "p": "Nǐ māma huì zuò fàn ma? Bàba ne?",
+     "tr": "Annen yemek yapmayı bilir mi? Ya baban?"
+    },
+    {
+     "h": "他们今天能不能做饭？",
+     "p": "Tāmen jīntiān néng bu néng zuò fàn?",
+     "tr": "Bugün yemek yapabilirler mi?"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "baslik": "Saatler, önce ve sonra (Ünite 11)",
+   "notlar": [
+    "Saat: 点 · tam saat: 点钟 (两点钟 2:00) · dakika: 分 (两点十分 2:10)",
+    "半 buçuk: 两点半 2:30 · 刻 çeyrek: 两点一刻 2:15, 五点三刻 5:45",
+    "差 kala: 差二十分两点 1:40, 差一刻十二点 11:45 (差 + dakika + saat)",
+    "2 saat 两点 olur, 二点 değil.",
+    "Fiil + 以后 / 以前: -dıktan sonra / -madan önce: 下课以后，我吃饭。 上课以前，我吃饭了。"
+   ],
+   "kelimeler": [
+    {
+     "h": "点",
+     "p": "diǎn",
+     "tr": "saat (saat kaç?)",
+     "ornek": {
+      "h": "现在几点？",
+      "p": "Xiànzài jǐ diǎn?",
+      "tr": "Şimdi saat kaç?"
+     }
+    },
+    {
+     "h": "点钟",
+     "p": "diǎnzhōng",
+     "tr": "saat (tam saat)",
+     "tahta": "diǎnzhòng",
+     "ornek": {
+      "h": "现在五点钟。",
+      "p": "Xiànzài wǔ diǎnzhōng.",
+      "tr": "Şimdi saat tam beş."
+     }
+    },
+    {
+     "h": "分钟",
+     "p": "fēnzhōng",
+     "tr": "dakika (süre)",
+     "tahta": "fēn zhōng",
+     "ornek": {
+      "h": "给我三分钟。",
+      "p": "Gěi wǒ sān fēnzhōng.",
+      "tr": "Bana üç dakika ver."
+     }
+    },
+    {
+     "h": "半",
+     "p": "bàn",
+     "tr": "buçuk, yarım",
+     "not": "半个月 yarım ay, 半个苹果 yarım elma, 半天 yarım gün",
+     "ornek": {
+      "h": "我们两点半上课。",
+      "p": "Wǒmen liǎng diǎn bàn shàng kè.",
+      "tr": "Saat iki buçukta derse giriyoruz."
+     }
+    },
+    {
+     "h": "刻",
+     "p": "kè",
+     "tr": "çeyrek (15 dakika)",
+     "ornek": {
+      "h": "现在两点一刻。",
+      "p": "Xiànzài liǎng diǎn yí kè.",
+      "tr": "Şimdi saat ikiyi çeyrek geçiyor."
+     }
+    },
+    {
+     "h": "差",
+     "p": "chà",
+     "tr": "kala, eksik",
+     "ornek": {
+      "h": "现在差五分六点。",
+      "p": "Xiànzài chà wǔ fēn liù diǎn.",
+      "tr": "Şimdi saat altıya beş var."
+     }
+    },
+    {
+     "h": "起床",
+     "p": "qǐchuáng",
+     "tr": "yataktan kalkmak",
+     "ornek": {
+      "h": "你几点起床？",
+      "p": "Nǐ jǐ diǎn qǐchuáng?",
+      "tr": "Saat kaçta kalkıyorsun?"
+     }
+    },
+    {
+     "h": "睡觉",
+     "p": "shuìjiào",
+     "tr": "uyumak",
+     "ornek": {
+      "h": "我十一点睡觉。",
+      "p": "Wǒ shíyī diǎn shuìjiào.",
+      "tr": "Saat on birde yatarım."
+     }
+    },
+    {
+     "h": "以后",
+     "p": "yǐhòu",
+     "tr": "-dan sonra",
+     "ornek": {
+      "h": "我们下课以后，我吃饭。",
+      "p": "Wǒmen xià kè yǐhòu, wǒ chī fàn.",
+      "tr": "Dersten sonra yemek yerim."
+     }
+    },
+    {
+     "h": "以前",
+     "p": "yǐqián",
+     "tr": "-den önce",
+     "ornek": {
+      "h": "我上课以前，吃饭了。",
+      "p": "Wǒ shàng kè yǐqián, chī fàn le.",
+      "tr": "Dersten önce yemek yedim."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "现在几点？",
+     "p": "Xiànzài jǐ diǎn?",
+     "tr": "Şimdi saat kaç?"
+    },
+    {
+     "h": "两点十分",
+     "p": "liǎng diǎn shí fēn",
+     "tr": "2:10"
+    },
+    {
+     "h": "十一点五十分",
+     "p": "shíyī diǎn wǔshí fēn",
+     "tr": "11:50"
+    },
+    {
+     "h": "五点半",
+     "p": "wǔ diǎn bàn",
+     "tr": "5:30"
+    },
+    {
+     "h": "五点三刻",
+     "p": "wǔ diǎn sān kè",
+     "tr": "5:45"
+    },
+    {
+     "h": "差二十分两点",
+     "p": "chà èrshí fēn liǎng diǎn",
+     "tr": "1:40 (ikiye yirmi var)"
+    },
+    {
+     "h": "差一刻十二点",
+     "p": "chà yí kè shí'èr diǎn",
+     "tr": "11:45 (on ikiye çeyrek var)"
+    },
+    {
+     "h": "我们今天几点上课了？",
+     "p": "Wǒmen jīntiān jǐ diǎn shàng kè le?",
+     "tr": "Bugün saat kaçta derse girdik?"
+    },
+    {
+     "h": "几点下课？",
+     "p": "Jǐ diǎn xià kè?",
+     "tr": "Ders saat kaçta bitiyor?"
+    },
+    {
+     "h": "你什么时候吃饭？",
+     "p": "Nǐ shénme shíhou chī fàn?",
+     "tr": "Ne zaman yemek yiyorsun?"
+    },
+    {
+     "h": "你什么时候去商场买书？",
+     "p": "Nǐ shénme shíhou qù shāngchǎng mǎi shū?",
+     "tr": "AVM'ye kitap almaya ne zaman gidiyorsun?"
+    },
+    {
+     "h": "我吃饭以后，去商场买书。",
+     "p": "Wǒ chī fàn yǐhòu, qù shāngchǎng mǎi shū.",
+     "tr": "Yemekten sonra AVM'ye kitap almaya giderim."
+    },
+    {
+     "h": "去商场以后，你做什么？",
+     "p": "Qù shāngchǎng yǐhòu, nǐ zuò shénme?",
+     "tr": "AVM'ye gittikten sonra ne yapıyorsun?"
+    },
+    {
+     "h": "去商场以后，我跟我的朋友喝咖啡。",
+     "p": "Qù shāngchǎng yǐhòu, wǒ gēn wǒ de péngyou hē kāfēi.",
+     "tr": "AVM'den sonra arkadaşımla kahve içerim."
+    },
+    {
+     "h": "上课以前，你做了什么？",
+     "p": "Shàng kè yǐqián, nǐ zuò le shénme?",
+     "tr": "Dersten önce ne yaptın?"
+    },
+    {
+     "h": "去中国以前，你要去哪儿？",
+     "p": "Qù Zhōngguó yǐqián, nǐ yào qù nǎr?",
+     "tr": "Çin'e gitmeden önce nereye gideceksin?"
+    },
+    {
+     "h": "我去中国以前，要去伊斯坦布尔。",
+     "p": "Wǒ qù Zhōngguó yǐqián, yào qù Yīsītǎnbù'ěr.",
+     "tr": "Çin'e gitmeden önce İstanbul'a gideceğim.",
+     "not": "要 burada gelecek zaman: -ecek"
+    }
+   ]
   }
  ]
 }
