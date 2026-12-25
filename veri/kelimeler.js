@@ -4192,6 +4192,1357 @@ window.KELIME_VERISI = {
      "not": "要 burada gelecek zaman: -ecek"
     }
    ]
+  },
+  {
+   "no": 21,
+   "baslik": "-dığı zaman, bütün, her (Ünite 12)",
+   "notlar": [
+    "…的时候: -dığı zaman. [Özne] + [eylem/durum] + 的时候 + [ana cümle]: 我在中国的时候，他们在土耳其。",
+    "全: bütün, tüm (全家, 全国, 全世界, 全身). 全 ile çoğunlukla 都 gelir: 全世界都知道他。",
+    "每: her. 每天, 每年, 每个人, 每(个)星期一. 每 ile de çoğunlukla 都 gelir: 我每天都喝咖啡。",
+    "Tahtada 全国家 yazıyordu; doğrusu 全国 (bütün ülke)."
+   ],
+   "kelimeler": [
+    {
+     "h": "的时候",
+     "p": "de shíhou",
+     "tr": "-dığı zaman, iken",
+     "ornek": {
+      "h": "我工作的时候，没有时间喝咖啡。",
+      "p": "Wǒ gōngzuò de shíhou, méiyǒu shíjiān hē kāfēi.",
+      "tr": "Çalışırken kahve içmeye vaktim yok."
+     }
+    },
+    {
+     "h": "什么时候",
+     "p": "shénme shíhou",
+     "tr": "ne zaman?",
+     "ornek": {
+      "h": "你什么时候去中国？",
+      "p": "Nǐ shénme shíhou qù Zhōngguó?",
+      "tr": "Çin'e ne zaman gidiyorsun?"
+     }
+    },
+    {
+     "h": "女儿",
+     "p": "nǚ'ér",
+     "tr": "kız evlat",
+     "ornek": {
+      "h": "我上课的时候，我的女儿起床了。",
+      "p": "Wǒ shàng kè de shíhou, wǒ de nǚ'ér qǐ chuáng le.",
+      "tr": "Ben dersteyken kızım kalktı."
+     }
+    },
+    {
+     "h": "开水",
+     "p": "kāishuǐ",
+     "tr": "kaynar su, kaynamış su",
+     "ornek": {
+      "h": "中国人吃饭的时候，很喜欢喝开水。",
+      "p": "Zhōngguórén chī fàn de shíhou, hěn xǐhuan hē kāishuǐ.",
+      "tr": "Çinliler yemek yerken sıcak su içmeyi çok sever."
+     }
+    },
+    {
+     "h": "全",
+     "p": "quán",
+     "tr": "bütün, tüm",
+     "not": "Tahtada 全世界知道他 yazıyordu; 都 eklenince daha doğal olur",
+     "ornek": {
+      "h": "全世界都知道他。",
+      "p": "Quán shìjiè dōu zhīdào tā.",
+      "tr": "Bütün dünya onu tanıyor."
+     }
+    },
+    {
+     "h": "全家",
+     "p": "quánjiā",
+     "tr": "bütün aile",
+     "ornek": {
+      "h": "昨天早上我们全家一起吃了早饭。",
+      "p": "Zuótiān zǎoshang wǒmen quánjiā yìqǐ chī le zǎofàn.",
+      "tr": "Dün sabah bütün aile birlikte kahvaltı yaptık."
+     }
+    },
+    {
+     "h": "全国",
+     "p": "quánguó",
+     "tr": "bütün ülke",
+     "not": "Tahtada 全国家 yazıyordu; doğrusu 全国",
+     "ornek": {
+      "h": "今天晚上全国一起过新年。",
+      "p": "Jīntiān wǎnshang quánguó yìqǐ guò xīnnián.",
+      "tr": "Bu akşam bütün ülke birlikte yılbaşını kutluyor."
+     }
+    },
+    {
+     "h": "世界",
+     "p": "shìjiè",
+     "tr": "dünya",
+     "ornek": {
+      "h": "中国是世界上人最多的国家之一。",
+      "p": "Zhōngguó shì shìjiè shang rén zuì duō de guójiā zhī yī.",
+      "tr": "Çin, dünyada nüfusu en kalabalık ülkelerden biri."
+     }
+    },
+    {
+     "h": "全世界",
+     "p": "quán shìjiè",
+     "tr": "tüm dünya",
+     "ornek": {
+      "h": "全世界都知道他。",
+      "p": "Quán shìjiè dōu zhīdào tā.",
+      "tr": "Bütün dünya onu tanıyor."
+     }
+    },
+    {
+     "h": "全身",
+     "p": "quánshēn",
+     "tr": "bütün vücut, vücudun her yeri",
+     "ornek": {
+      "h": "我全身都疼。",
+      "p": "Wǒ quánshēn dōu téng.",
+      "tr": "Her yerim ağrıyor."
+     }
+    },
+    {
+     "h": "新年",
+     "p": "xīnnián",
+     "tr": "yeni yıl",
+     "ornek": {
+      "h": "新年快乐！",
+      "p": "Xīnnián kuàilè!",
+      "tr": "Mutlu yıllar!"
+     }
+    },
+    {
+     "h": "过新年",
+     "p": "guò xīnnián",
+     "tr": "yeni yılı kutlamak",
+     "ornek": {
+      "h": "你在哪儿过新年？",
+      "p": "Nǐ zài nǎr guò xīnnián?",
+      "tr": "Yılbaşını nerede kutluyorsun?"
+     }
+    },
+    {
+     "h": "每",
+     "p": "měi",
+     "tr": "her",
+     "ornek": {
+      "h": "每个人都喜欢他。",
+      "p": "Měi ge rén dōu xǐhuan tā.",
+      "tr": "Herkes onu sever."
+     }
+    },
+    {
+     "h": "每年",
+     "p": "měi nián",
+     "tr": "her yıl",
+     "ornek": {
+      "h": "我每年都去中国。",
+      "p": "Wǒ měi nián dōu qù Zhōngguó.",
+      "tr": "Her yıl Çin'e giderim."
+     }
+    },
+    {
+     "h": "每个人",
+     "p": "měi ge rén",
+     "tr": "herkes, her bir kişi",
+     "ornek": {
+      "h": "每个人都有名字。",
+      "p": "Měi ge rén dōu yǒu míngzi.",
+      "tr": "Herkesin bir adı var."
+     }
+    },
+    {
+     "h": "瓶",
+     "p": "píng",
+     "tr": "şişe (ölçü kelimesi)",
+     "ornek": {
+      "h": "我要一瓶水。",
+      "p": "Wǒ yào yì píng shuǐ.",
+      "tr": "Bir şişe su istiyorum."
+     }
+    },
+    {
+     "h": "酒",
+     "p": "jiǔ",
+     "tr": "içki, alkol",
+     "ornek": {
+      "h": "每瓶酒都很贵。",
+      "p": "Měi píng jiǔ dōu hěn guì.",
+      "tr": "Her şişe içki çok pahalı."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "我在中国的时候，他们在土耳其。",
+     "p": "Wǒ zài Zhōngguó de shíhou, tāmen zài Tǔ'ěrqí.",
+     "tr": "Ben Çin'deyken onlar Türkiye'deydi."
+    },
+    {
+     "h": "我来的时候，他不在这儿。",
+     "p": "Wǒ lái de shíhou, tā bú zài zhèr.",
+     "tr": "Ben geldiğimde o burada değildi."
+    },
+    {
+     "h": "中国人吃饭的时候，很喜欢喝开水。",
+     "p": "Zhōngguórén chī fàn de shíhou, hěn xǐhuan hē kāishuǐ.",
+     "tr": "Çinliler yemek yerken sıcak su içmeyi çok sever."
+    },
+    {
+     "h": "昨天早上我们全家一起吃了早饭。",
+     "p": "Zuótiān zǎoshang wǒmen quánjiā yìqǐ chī le zǎofàn.",
+     "tr": "Dün sabah bütün aile birlikte kahvaltı yaptık."
+    },
+    {
+     "h": "每天 · 每年 · 每一天 · 每一年 · 每个人",
+     "p": "měi tiān · měi nián · měi yì tiān · měi yì nián · měi ge rén",
+     "tr": "her gün · her yıl · her bir gün · her bir yıl · herkes"
+    },
+    {
+     "h": "每星期一 / 每个星期一",
+     "p": "měi xīngqīyī / měi ge xīngqīyī",
+     "tr": "her pazartesi"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "baslik": "Sağlık, hastane ve ilaç (Ünite 12)",
+   "notlar": [
+    "Ağrı: [vücut yeri] + 疼: 头疼, 手疼, 嗓子疼. 疼 ve 病 'hastalık' radikali 疒 taşır.",
+    "您身体怎么样？ yaşlılara sağlık sorarken kullanılır. 不舒服 'rahatsızım, iyi değilim' demektir.",
+    "想 üç anlam: 1) istemek 我想去中国 2) düşünmek 我在想去不去中国 3) özlemek 我想你。",
+    "多 + fiil: zaten yaptığın şeyi daha fazla yap: 多喝开水 (bol su iç).",
+    "医生/医院/医学 ile 学生/学院/数学: 医 tıp, 学 öğrenim; 生 kişi, 院 kurum.",
+    "住院 hastaneye yatmak, 出院 taburcu olmak."
+   ],
+   "kelimeler": [
+    {
+     "h": "身体",
+     "p": "shēntǐ",
+     "tr": "vücut; sağlık",
+     "not": "Yaşlılara sorulur",
+     "ornek": {
+      "h": "您身体怎么样？",
+      "p": "Nín shēntǐ zěnmeyàng?",
+      "tr": "Sağlığınız nasıl?"
+     }
+    },
+    {
+     "h": "舒服",
+     "p": "shūfu",
+     "tr": "rahat",
+     "ornek": {
+      "h": "我今天不舒服。",
+      "p": "Wǒ jīntiān bù shūfu.",
+      "tr": "Bugün rahatsızım (iyi değilim)."
+     }
+    },
+    {
+     "h": "锻炼",
+     "p": "duànliàn",
+     "tr": "egzersiz yapmak, çalıştırmak",
+     "ornek": {
+      "h": "我每天都锻炼身体。",
+      "p": "Wǒ měi tiān dōu duànliàn shēntǐ.",
+      "tr": "Her gün spor yaparım."
+     }
+    },
+    {
+     "h": "头",
+     "p": "tóu",
+     "tr": "baş, kafa",
+     "ornek": {
+      "h": "我头疼。",
+      "p": "Wǒ tóu téng.",
+      "tr": "Başım ağrıyor."
+     }
+    },
+    {
+     "h": "疼",
+     "p": "téng",
+     "tr": "ağrımak, ağrı",
+     "not": "Hastalık radikali 疒",
+     "ornek": {
+      "h": "我全身都疼。",
+      "p": "Wǒ quánshēn dōu téng.",
+      "tr": "Her yerim ağrıyor."
+     }
+    },
+    {
+     "h": "头疼",
+     "p": "tóuténg",
+     "tr": "baş ağrısı, başı ağrımak",
+     "ornek": {
+      "h": "我有点儿头疼。",
+      "p": "Wǒ yǒudiǎnr tóuténg.",
+      "tr": "Başım biraz ağrıyor."
+     }
+    },
+    {
+     "h": "手",
+     "p": "shǒu",
+     "tr": "el",
+     "ornek": {
+      "h": "我手疼。",
+      "p": "Wǒ shǒu téng.",
+      "tr": "Elim ağrıyor."
+     }
+    },
+    {
+     "h": "嗓子",
+     "p": "sǎngzi",
+     "tr": "boğaz",
+     "ornek": {
+      "h": "我嗓子疼。",
+      "p": "Wǒ sǎngzi téng.",
+      "tr": "Boğazım ağrıyor."
+     }
+    },
+    {
+     "h": "病",
+     "p": "bìng",
+     "tr": "hastalık; hasta olmak",
+     "not": "有病吗？ mecazen 'hasta mısın sen?' (kaba)",
+     "ornek": {
+      "h": "我病了。",
+      "p": "Wǒ bìng le.",
+      "tr": "Hastalandım."
+     }
+    },
+    {
+     "h": "生病",
+     "p": "shēng bìng",
+     "tr": "hastalanmak",
+     "ornek": {
+      "h": "他生病了，今天不能来。",
+      "p": "Tā shēng bìng le, jīntiān bù néng lái.",
+      "tr": "O hastalandı, bugün gelemiyor."
+     }
+    },
+    {
+     "h": "病人",
+     "p": "bìngrén",
+     "tr": "hasta (kişi)",
+     "ornek": {
+      "h": "医院有很多病人。",
+      "p": "Yīyuàn yǒu hěn duō bìngrén.",
+      "tr": "Hastanede çok hasta var."
+     }
+    },
+    {
+     "h": "感冒",
+     "p": "gǎnmào",
+     "tr": "soğuk algınlığı, üşütmek",
+     "ornek": {
+      "h": "我感冒了。",
+      "p": "Wǒ gǎnmào le.",
+      "tr": "Üşüttüm (grip oldum)."
+     }
+    },
+    {
+     "h": "医院",
+     "p": "yīyuàn",
+     "tr": "hastane",
+     "ornek": {
+      "h": "我去了医院看病。",
+      "p": "Wǒ qù le yīyuàn kàn bìng.",
+      "tr": "Muayene olmak için hastaneye gittim."
+     }
+    },
+    {
+     "h": "医学",
+     "p": "yīxué",
+     "tr": "tıp",
+     "ornek": {
+      "h": "我妹妹学习医学。",
+      "p": "Wǒ mèimei xuéxí yīxué.",
+      "tr": "Kız kardeşim tıp okuyor."
+     }
+    },
+    {
+     "h": "数学",
+     "p": "shùxué",
+     "tr": "matematik",
+     "ornek": {
+      "h": "数学很难。",
+      "p": "Shùxué hěn nán.",
+      "tr": "Matematik çok zor."
+     }
+    },
+    {
+     "h": "看病",
+     "p": "kàn bìng",
+     "tr": "muayene olmak; (doktor) hasta bakmak",
+     "not": "Tahtadaki 他说了多喝开水 yerine 他说要多喝开水 daha doğal",
+     "ornek": {
+      "h": "医生看了我的病，他说要多喝开水。",
+      "p": "Yīshēng kàn le wǒ de bìng, tā shuō yào duō hē kāishuǐ.",
+      "tr": "Doktor beni muayene etti, bol sıcak su içmem gerektiğini söyledi."
+     }
+    },
+    {
+     "h": "住",
+     "p": "zhù",
+     "tr": "oturmak, yaşamak, kalmak",
+     "ornek": {
+      "h": "我在北京住了两年。",
+      "p": "Wǒ zài Běijīng zhù le liǎng nián.",
+      "tr": "Pekin'de iki yıl yaşadım."
+     }
+    },
+    {
+     "h": "住院",
+     "p": "zhù yuàn",
+     "tr": "hastaneye yatmak",
+     "ornek": {
+      "h": "她昨天晚上住院了。",
+      "p": "Tā zuótiān wǎnshang zhù yuàn le.",
+      "tr": "Dün akşam hastaneye yattı."
+     }
+    },
+    {
+     "h": "出院",
+     "p": "chū yuàn",
+     "tr": "taburcu olmak",
+     "ornek": {
+      "h": "她什么时候能出院？",
+      "p": "Tā shénme shíhou néng chū yuàn?",
+      "tr": "Ne zaman taburcu olabilir?"
+     }
+    },
+    {
+     "h": "药",
+     "p": "yào",
+     "tr": "ilaç",
+     "not": "Bitki radikali 艹 + ipek 纟 + kaşık 勺",
+     "ornek": {
+      "h": "你要吃药。",
+      "p": "Nǐ yào chī yào.",
+      "tr": "İlaç içmelisin."
+     }
+    },
+    {
+     "h": "吃药",
+     "p": "chī yào",
+     "tr": "ilaç içmek",
+     "ornek": {
+      "h": "你每天吃几次药？",
+      "p": "Nǐ měi tiān chī jǐ cì yào?",
+      "tr": "Günde kaç kez ilaç içiyorsun?"
+     }
+    },
+    {
+     "h": "中药",
+     "p": "zhōngyào",
+     "tr": "Çin tıbbı ilacı",
+     "ornek": {
+      "h": "我不喜欢吃中药。",
+      "p": "Wǒ bù xǐhuan chī zhōngyào.",
+      "tr": "Çin ilacı içmeyi sevmem."
+     }
+    },
+    {
+     "h": "西药",
+     "p": "xīyào",
+     "tr": "Batı tıbbı ilacı",
+     "ornek": {
+      "h": "你吃中药还是吃西药？",
+      "p": "Nǐ chī zhōngyào háishi chī xīyào?",
+      "tr": "Çin ilacı mı içiyorsun, Batı ilacı mı?"
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "我去了医院看病。医院有很多病人。",
+     "p": "Wǒ qù le yīyuàn kàn bìng. Yīyuàn yǒu hěn duō bìngrén.",
+     "tr": "Muayene olmak için hastaneye gittim. Hastanede çok hasta vardı."
+    },
+    {
+     "h": "医生看了我的病，他说要多喝开水。",
+     "p": "Yīshēng kàn le wǒ de bìng, tā shuō yào duō hē kāishuǐ.",
+     "tr": "Doktor beni muayene etti, bol sıcak su içmemi söyledi."
+    },
+    {
+     "h": "我想你。",
+     "p": "Wǒ xiǎng nǐ.",
+     "tr": "Seni özledim."
+    },
+    {
+     "h": "我在想去不去中国。",
+     "p": "Wǒ zài xiǎng qù bu qù Zhōngguó.",
+     "tr": "Çin'e gidip gitmemeyi düşünüyorum.",
+     "not": "Tahtada 我想去不去中国 yazıyordu"
+    },
+    {
+     "h": "A: 你妈妈不在家吗？ B: 她不在。她昨天晚上住院了。",
+     "p": "A: Nǐ māma bú zài jiā ma? B: Tā bú zài. Tā zuótiān wǎnshang zhù yuàn le.",
+     "tr": "A: Annen evde değil mi? B: Değil. Dün akşam hastaneye yattı."
+    },
+    {
+     "h": "A: 是吗？她什么时候能出院？ B: 明天下午出院。",
+     "p": "A: Shì ma? Tā shénme shíhou néng chū yuàn? B: Míngtiān xiàwǔ chū yuàn.",
+     "tr": "A: Öyle mi? Ne zaman taburcu olabilir? B: Yarın öğleden sonra."
+    },
+    {
+     "h": "我住在Bostanlı。",
+     "p": "Wǒ zhù zài Bostanlı.",
+     "tr": "Bostanlı'da oturuyorum."
+    },
+    {
+     "h": "你们来我家住一个晚上。",
+     "p": "Nǐmen lái wǒ jiā zhù yí ge wǎnshang.",
+     "tr": "Bize gelin, bir gece kalın."
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "baslik": "要, 吧, 还是, giysi ve 给 (Ünite 12)",
+   "notlar": [
+    "要 'gerekmek, -malı': karşı tarafa ya da 3. kişiye bir şey yapıp yapmamasını söylerken: 你要喝水。 Olumsuz: 不要说土耳其语 (konuşma). 不要。 yapma · 不要了。 istemem.",
+    "吧: 1) öneri, 'hadi': 走吧。 2) tahmin, '...di mi?': 你是老师吧？ (吗 ile sorunca fikrin yok, 吧 ile sorunca öyle düşünüyorsun).",
+    "好的 tamam · 好啊！ tamam, süper! · 好吧 peki, madem (pek gönüllü değil).",
+    "还是 'yoksa, mı... mı': sadece sorularda: 你要喝咖啡还是喝茶？ Cevap: 都可以 / 都行。",
+    "好 + fiil: 好喝/好吃/好看 (içmesi/yemesi/bakması güzel); karşıtı 难喝/难吃/难看.",
+    "Nesne + 怎么 + fiil: … nasıl yapılır? 这个汉字怎么写？ 怎么样 ise yorum ister, sıfatla cevaplanır.",
+    "给: cümlede başka fiil varsa '-e/-a' (A 给 B fiil): 妈妈给我们做饭。 Başka fiil yoksa 'vermek': 老师给了我一本书。",
+    "说 'demek' (alıntı): 老师说“我不去”。 告诉 'söylemek, bildirmek': 老师告诉我她不去。",
+    "一起 çoğunlukla 跟 / 和 ile: 我跟他一起去。"
+   ],
+   "kelimeler": [
+    {
+     "h": "不要",
+     "p": "bú yào",
+     "tr": "yapma, -me; istemem",
+     "not": "要 burada 'gerekmek, -malı': 你要去医院。 Hastaneye gitmelisin",
+     "ornek": {
+      "h": "不要说土耳其语。",
+      "p": "Bú yào shuō Tǔ'ěrqíyǔ.",
+      "tr": "Türkçe konuşmayın."
+     }
+    },
+    {
+     "h": "吧",
+     "p": "ba",
+     "tr": "hadi (öneri); ...di mi?",
+     "ornek": {
+      "h": "我们出去吃饭吧。",
+      "p": "Wǒmen chūqu chī fàn ba.",
+      "tr": "Hadi dışarıda yemek yiyelim."
+     }
+    },
+    {
+     "h": "对",
+     "p": "duì",
+     "tr": "doğru",
+     "ornek": {
+      "h": "你是老师，对吧？",
+      "p": "Nǐ shì lǎoshī, duì ba?",
+      "tr": "Sen öğretmensin, değil mi?"
+     }
+    },
+    {
+     "h": "还是",
+     "p": "háishi",
+     "tr": "yoksa, mı... mı (soruda)",
+     "ornek": {
+      "h": "你要喝咖啡还是喝茶？",
+      "p": "Nǐ yào hē kāfēi háishi hē chá?",
+      "tr": "Kahve mi içmek istersin, çay mı?"
+     }
+    },
+    {
+     "h": "愿意",
+     "p": "yuànyì",
+     "tr": "istekli olmak, gönüllü olmak",
+     "not": "Tahtada yuànyi de yazıyordu; ikisi de duyulur",
+     "ornek": {
+      "h": "你愿意不愿意跟我去？",
+      "p": "Nǐ yuànyì bu yuànyì gēn wǒ qù?",
+      "tr": "Benimle gelmek ister misin?"
+     }
+    },
+    {
+     "h": "冻",
+     "p": "dòng",
+     "tr": "donmak",
+     "ornek": {
+      "h": "水冻了。",
+      "p": "Shuǐ dòng le.",
+      "tr": "Su dondu."
+     }
+    },
+    {
+     "h": "穿",
+     "p": "chuān",
+     "tr": "giymek",
+     "ornek": {
+      "h": "今天很冷，你要多穿衣服。",
+      "p": "Jīntiān hěn lěng, nǐ yào duō chuān yīfu.",
+      "tr": "Bugün çok soğuk, kalın giyinmelisin."
+     }
+    },
+    {
+     "h": "衣服",
+     "p": "yīfu",
+     "tr": "giysi, elbise",
+     "ornek": {
+      "h": "爸爸给妈妈买了一件衣服。",
+      "p": "Bàba gěi māma mǎi le yí jiàn yīfu.",
+      "tr": "Babam anneme bir giysi aldı."
+     }
+    },
+    {
+     "h": "件",
+     "p": "jiàn",
+     "tr": "tane (giysi, iş için ölçü kelimesi)",
+     "ornek": {
+      "h": "我买了两件衣服。",
+      "p": "Wǒ mǎi le liǎng jiàn yīfu.",
+      "tr": "İki parça giysi aldım."
+     }
+    },
+    {
+     "h": "洗",
+     "p": "xǐ",
+     "tr": "yıkamak",
+     "ornek": {
+      "h": "我每天都洗衣服。",
+      "p": "Wǒ měi tiān dōu xǐ yīfu.",
+      "tr": "Her gün çamaşır yıkarım."
+     }
+    },
+    {
+     "h": "洗衣服",
+     "p": "xǐ yīfu",
+     "tr": "çamaşır yıkamak",
+     "ornek": {
+      "h": "妈妈在洗衣服。",
+      "p": "Māma zài xǐ yīfu.",
+      "tr": "Annem çamaşır yıkıyor."
+     }
+    },
+    {
+     "h": "洗手",
+     "p": "xǐ shǒu",
+     "tr": "el yıkamak",
+     "ornek": {
+      "h": "吃饭以前要洗手。",
+      "p": "Chī fàn yǐqián yào xǐ shǒu.",
+      "tr": "Yemekten önce el yıkamalısın."
+     }
+    },
+    {
+     "h": "好喝",
+     "p": "hǎohē",
+     "tr": "içmesi güzel, lezzetli (içecek)",
+     "ornek": {
+      "h": "这个咖啡很好喝。",
+      "p": "Zhège kāfēi hěn hǎohē.",
+      "tr": "Bu kahve çok lezzetli."
+     }
+    },
+    {
+     "h": "难喝",
+     "p": "nánhē",
+     "tr": "içmesi kötü",
+     "ornek": {
+      "h": "这个茶太难喝了。",
+      "p": "Zhège chá tài nánhē le.",
+      "tr": "Bu çay çok kötü."
+     }
+    },
+    {
+     "h": "好吃",
+     "p": "hǎochī",
+     "tr": "lezzetli (yemek)",
+     "ornek": {
+      "h": "中国菜很好吃。",
+      "p": "Zhōngguó cài hěn hǎochī.",
+      "tr": "Çin yemeği çok lezzetli."
+     }
+    },
+    {
+     "h": "难吃",
+     "p": "nánchī",
+     "tr": "tatsız, yemesi kötü",
+     "ornek": {
+      "h": "这个饭很难吃。",
+      "p": "Zhège fàn hěn nánchī.",
+      "tr": "Bu yemek çok kötü."
+     }
+    },
+    {
+     "h": "好看",
+     "p": "hǎokàn",
+     "tr": "güzel, hoş görünen",
+     "ornek": {
+      "h": "这件衣服很好看。",
+      "p": "Zhè jiàn yīfu hěn hǎokàn.",
+      "tr": "Bu giysi çok güzel."
+     }
+    },
+    {
+     "h": "难看",
+     "p": "nánkàn",
+     "tr": "çirkin",
+     "ornek": {
+      "h": "那件衣服有点儿难看。",
+      "p": "Nà jiàn yīfu yǒudiǎnr nánkàn.",
+      "tr": "O giysi biraz çirkin."
+     }
+    },
+    {
+     "h": "菜",
+     "p": "cài",
+     "tr": "yemek (çeşidi); sebze",
+     "ornek": {
+      "h": "你会做中国菜吗？",
+      "p": "Nǐ huì zuò Zhōngguó cài ma?",
+      "tr": "Çin yemeği yapabiliyor musun?"
+     }
+    },
+    {
+     "h": "书",
+     "p": "shū",
+     "tr": "kitap",
+     "ornek": {
+      "h": "我给弟弟买了一本书。",
+      "p": "Wǒ gěi dìdi mǎi le yì běn shū.",
+      "tr": "Erkek kardeşime bir kitap aldım."
+     }
+    },
+    {
+     "h": "休息",
+     "p": "xiūxi",
+     "tr": "dinlenmek, ara vermek; izinli olmak",
+     "not": "Çalışmadığın gün için de: 你星期几休息？",
+     "ornek": {
+      "h": "你在这儿休息一下。",
+      "p": "Nǐ zài zhèr xiūxi yíxià.",
+      "tr": "Burada biraz dinlen."
+     }
+    },
+    {
+     "h": "告诉",
+     "p": "gàosu",
+     "tr": "söylemek, bildirmek (tell)",
+     "tahta": "gàosù",
+     "not": "Sözlük biçimi gàosu",
+     "ornek": {
+      "h": "阿尔祖老师告诉我们她不去。",
+      "p": "Ā'ěrzǔ lǎoshī gàosu wǒmen tā bú qù.",
+      "tr": "Arzu hoca bize gitmeyeceğini söyledi."
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "你要喝水。",
+     "p": "Nǐ yào hē shuǐ.",
+     "tr": "Su içmelisin."
+    },
+    {
+     "h": "你要去医院。",
+     "p": "Nǐ yào qù yīyuàn.",
+     "tr": "Hastaneye gitmelisin."
+    },
+    {
+     "h": "不要。 / 不要了。",
+     "p": "Bú yào. / Bú yào le.",
+     "tr": "Yapma. / İstemem (artık)."
+    },
+    {
+     "h": "走吧。",
+     "p": "Zǒu ba.",
+     "tr": "Hadi gidelim."
+    },
+    {
+     "h": "你们说一点儿汉语吧。",
+     "p": "Nǐmen shuō yìdiǎnr Hànyǔ ba.",
+     "tr": "Hadi biraz Çince konuşun."
+    },
+    {
+     "h": "你是老师吗？ / 你是老师吧？",
+     "p": "Nǐ shì lǎoshī ma? / Nǐ shì lǎoshī ba?",
+     "tr": "Öğretmen misin? (fikrim yok) / Öğretmensin, değil mi?"
+    },
+    {
+     "h": "你饿了吧？",
+     "p": "Nǐ è le ba?",
+     "tr": "Acıktın, değil mi?"
+    },
+    {
+     "h": "好的。 · 好啊！ · 好吧。",
+     "p": "Hǎo de. · Hǎo a! · Hǎo ba.",
+     "tr": "Tamam. · Tamam, süper! · Peki, madem."
+    },
+    {
+     "h": "A: 你要喝咖啡还是喝茶？ B: 都可以。/ 都行。",
+     "p": "A: Nǐ yào hē kāfēi háishi hē chá? B: Dōu kěyǐ. / Dōu xíng.",
+     "tr": "A: Kahve mi istersin, çay mı? B: Fark etmez."
+    },
+    {
+     "h": "你愿意喝酒还是愿意喝咖啡？",
+     "p": "Nǐ yuànyì hē jiǔ háishi yuànyì hē kāfēi?",
+     "tr": "İçki mi içmek istersin, kahve mi?"
+    },
+    {
+     "h": "这个汉字怎么写？",
+     "p": "Zhège Hànzì zěnme xiě?",
+     "tr": "Bu karakter nasıl yazılır?"
+    },
+    {
+     "h": "这个汉字怎么读？",
+     "p": "Zhège Hànzì zěnme dú?",
+     "tr": "Bu karakter nasıl okunur?"
+    },
+    {
+     "h": "妈妈给我做饭。",
+     "p": "Māma gěi wǒ zuò fàn.",
+     "tr": "Annem bana yemek yapar."
+    },
+    {
+     "h": "我给妈妈打电话了。",
+     "p": "Wǒ gěi māma dǎ diànhuà le.",
+     "tr": "Anneme telefon ettim."
+    },
+    {
+     "h": "男朋友给了我一本书。",
+     "p": "Nán péngyou gěi le wǒ yì běn shū.",
+     "tr": "Erkek arkadaşım bana bir kitap verdi.",
+     "not": "Tahtada 男朋友给我一本书了 yazıyordu"
+    },
+    {
+     "h": "A: 你星期几休息？ B: 我星期四休息。",
+     "p": "A: Nǐ xīngqī jǐ xiūxi? B: Wǒ xīngqīsì xiūxi.",
+     "tr": "A: Haftanın hangi günü izinlisin? B: Perşembe."
+    },
+    {
+     "h": "我买了一点儿苹果。",
+     "p": "Wǒ mǎi le yìdiǎnr píngguǒ.",
+     "tr": "Biraz elma aldım."
+    },
+    {
+     "h": "我有点儿累了。",
+     "p": "Wǒ yǒudiǎnr lèi le.",
+     "tr": "Biraz yoruldum."
+    },
+    {
+     "h": "阿尔祖老师说：“我不去。”",
+     "p": "Ā'ěrzǔ lǎoshī shuō: \"Wǒ bú qù.\"",
+     "tr": "Arzu hoca \"gitmeyeceğim\" dedi."
+    },
+    {
+     "h": "谁告诉我，现在几点？",
+     "p": "Shéi gàosu wǒ, xiànzài jǐ diǎn?",
+     "tr": "Kim söyler, saat kaç?"
+    },
+    {
+     "h": "我们今天几点要下课？",
+     "p": "Wǒmen jīntiān jǐ diǎn yào xiàkè?",
+     "tr": "Bugün dersten kaçta çıkacağız?"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "baslik": "Genç kız, duymak, elektrikli şeyler ve ev (Ünite 13)",
+   "notlar": [
+    "听说: duyduğuma göre. 我听老师说… = öğretmenden duyduğuma göre…",
+    "说 'demek' (alıntı, say): 他给妈妈说“我不去”。 告诉 'söylemek' (tell): 他告诉妈妈他不去。",
+    "了 durum değişikliğini gösterir: 我有女朋友了。 (artık kız arkadaşım var)",
+    "电 elektrik: 电影 film (elektrikli gölge), 电话 telefon (elektrikli söz), 电脑 bilgisayar (elektrikli beyin), 电视 televizyon.",
+    "件 bir iş/mesele için de ölçü kelimesi: 一件事儿. 间 oda/ev için: 一间房子."
+   ],
+   "kelimeler": [
+    {
+     "h": "姑娘",
+     "p": "gūniang",
+     "tr": "genç kız",
+     "ornek": {
+      "h": "那个姑娘是谁？",
+      "p": "Nàge gūniang shì shéi?",
+      "tr": "O kız kim?"
+     }
+    },
+    {
+     "h": "听说",
+     "p": "tīngshuō",
+     "tr": "duymak, duyduğuma göre",
+     "ornek": {
+      "h": "我听说你得了感冒。",
+      "p": "Wǒ tīngshuō nǐ dé le gǎnmào.",
+      "tr": "Duyduğuma göre grip olmuşsun."
+     }
+    },
+    {
+     "h": "得",
+     "p": "dé",
+     "tr": "(hastalığa) yakalanmak; elde etmek",
+     "ornek": {
+      "h": "他得了感冒。",
+      "p": "Tā dé le gǎnmào.",
+      "tr": "Grip oldu."
+     }
+    },
+    {
+     "h": "事儿",
+     "p": "shìr",
+     "tr": "iş, şey, mesele",
+     "ornek": {
+      "h": "我要告诉你一件事儿。",
+      "p": "Wǒ yào gàosu nǐ yí jiàn shìr.",
+      "tr": "Sana bir şey söyleyeceğim."
+     }
+    },
+    {
+     "h": "散步",
+     "p": "sànbù",
+     "tr": "yürüyüşe çıkmak",
+     "tahta": "sànbu",
+     "not": "Sözlük biçimi sànbù",
+     "ornek": {
+      "h": "我们一起去散步吧。",
+      "p": "Wǒmen yìqǐ qù sànbù ba.",
+      "tr": "Hadi birlikte yürüyüşe çıkalım."
+     }
+    },
+    {
+     "h": "电",
+     "p": "diàn",
+     "tr": "elektrik",
+     "ornek": {
+      "h": "今天没有电。",
+      "p": "Jīntiān méiyǒu diàn.",
+      "tr": "Bugün elektrik yok."
+     }
+    },
+    {
+     "h": "电子",
+     "p": "diànzǐ",
+     "tr": "elektronik",
+     "ornek": {
+      "h": "我喜欢电子音乐。",
+      "p": "Wǒ xǐhuan diànzǐ yīnyuè.",
+      "tr": "Elektronik müziği severim."
+     }
+    },
+    {
+     "h": "电影",
+     "p": "diànyǐng",
+     "tr": "film",
+     "not": "Elektrikli gölge",
+     "ornek": {
+      "h": "我们一起去看电影吧。",
+      "p": "Wǒmen yìqǐ qù kàn diànyǐng ba.",
+      "tr": "Hadi birlikte film izlemeye gidelim."
+     }
+    },
+    {
+     "h": "电影院",
+     "p": "diànyǐngyuàn",
+     "tr": "sinema",
+     "ornek": {
+      "h": "电影院在哪儿？",
+      "p": "Diànyǐngyuàn zài nǎr?",
+      "tr": "Sinema nerede?"
+     }
+    },
+    {
+     "h": "电话",
+     "p": "diànhuà",
+     "tr": "telefon",
+     "not": "Elektrikli söz",
+     "ornek": {
+      "h": "你的电话是多少？",
+      "p": "Nǐ de diànhuà shì duōshao?",
+      "tr": "Telefon numaran kaç?"
+     }
+    },
+    {
+     "h": "打电话",
+     "p": "dǎ diànhuà",
+     "tr": "telefon etmek",
+     "ornek": {
+      "h": "我给妈妈打电话。",
+      "p": "Wǒ gěi māma dǎ diànhuà.",
+      "tr": "Annemi telefonla arıyorum."
+     }
+    },
+    {
+     "h": "电脑",
+     "p": "diànnǎo",
+     "tr": "bilgisayar",
+     "not": "Elektrikli beyin",
+     "ornek": {
+      "h": "我的电脑很贵。",
+      "p": "Wǒ de diànnǎo hěn guì.",
+      "tr": "Bilgisayarım çok pahalı."
+     }
+    },
+    {
+     "h": "脑子",
+     "p": "nǎozi",
+     "tr": "beyin, akıl",
+     "ornek": {
+      "h": "他脑子很好。",
+      "p": "Tā nǎozi hěn hǎo.",
+      "tr": "Onun kafası çok iyi çalışır."
+     }
+    },
+    {
+     "h": "电视",
+     "p": "diànshì",
+     "tr": "televizyon",
+     "ornek": {
+      "h": "爸爸在看电视。",
+      "p": "Bàba zài kàn diànshì.",
+      "tr": "Babam televizyon izliyor."
+     }
+    },
+    {
+     "h": "房子",
+     "p": "fángzi",
+     "tr": "ev (bina)",
+     "ornek": {
+      "h": "阿尔祖老师12月租了一间房子。",
+      "p": "Ā'ěrzǔ lǎoshī shí'èr yuè zū le yì jiān fángzi.",
+      "tr": "Arzu hoca aralıkta bir ev kiraladı."
+     }
+    },
+    {
+     "h": "租",
+     "p": "zū",
+     "tr": "kiralamak",
+     "ornek": {
+      "h": "我想租一间房子。",
+      "p": "Wǒ xiǎng zū yì jiān fángzi.",
+      "tr": "Bir ev kiralamak istiyorum."
+     }
+    },
+    {
+     "h": "间",
+     "p": "jiān",
+     "tr": "oda/ev için ölçü kelimesi",
+     "not": "时间 kelimesindeki 间",
+     "ornek": {
+      "h": "这间宿舍很小。",
+      "p": "Zhè jiān sùshè hěn xiǎo.",
+      "tr": "Bu yurt odası çok küçük."
+     }
+    },
+    {
+     "h": "公司",
+     "p": "gōngsī",
+     "tr": "şirket",
+     "ornek": {
+      "h": "爸爸的公司在Konak。",
+      "p": "Bàba de gōngsī zài Konak.",
+      "tr": "Babamın şirketi Konak'ta."
+     }
+    },
+    {
+     "h": "兄弟姐妹",
+     "p": "xiōngdì jiěmèi",
+     "tr": "kardeşler",
+     "ornek": {
+      "h": "你有没有兄弟姐妹？",
+      "p": "Nǐ yǒu méiyǒu xiōngdì jiěmèi?",
+      "tr": "Kardeşin var mı?"
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "A: 那个姑娘是谁？ B: 那个姑娘是我的朋友。",
+     "p": "A: Nàge gūniang shì shéi? B: Nàge gūniang shì wǒ de péngyou.",
+     "tr": "A: O kız kim? B: O kız benim arkadaşım."
+    },
+    {
+     "h": "A: 那个姑娘怎么样？ B: 那个姑娘很忙。",
+     "p": "A: Nàge gūniang zěnmeyàng? B: Nàge gūniang hěn máng.",
+     "tr": "A: O kız nasıl? B: Çok meşgul."
+    },
+    {
+     "h": "我听老师说明天没有课。",
+     "p": "Wǒ tīng lǎoshī shuō míngtiān méiyǒu kè.",
+     "tr": "Öğretmenden duyduğuma göre yarın ders yok."
+    },
+    {
+     "h": "他给妈妈说“我不去”。",
+     "p": "Tā gěi māma shuō \"wǒ bú qù\".",
+     "tr": "Annesine \"gitmeyeceğim\" dedi."
+    },
+    {
+     "h": "他告诉妈妈他不去。",
+     "p": "Tā gàosu māma tā bú qù.",
+     "tr": "Annesine gitmeyeceğini söyledi."
+    },
+    {
+     "h": "A: 我要告诉你一件事儿。 B: 什么事儿？",
+     "p": "A: Wǒ yào gàosu nǐ yí jiàn shìr. B: Shénme shìr?",
+     "tr": "A: Sana bir şey söyleyeceğim. B: Ne oldu?"
+    },
+    {
+     "h": "A: 我有女朋友了。 B: 是吗？这是好事儿啊！",
+     "p": "A: Wǒ yǒu nǚ péngyou le. B: Shì ma? Zhè shì hǎo shìr a!",
+     "tr": "A: Kız arkadaşım oldu. B: Öyle mi? Bu iyi bir haber!"
+    },
+    {
+     "h": "我很喜欢学习汉语，可是我的汉语还不太好。",
+     "p": "Wǒ hěn xǐhuan xuéxí Hànyǔ, kěshì wǒ de Hànyǔ hái bú tài hǎo.",
+     "tr": "Çince öğrenmeyi çok seviyorum ama Çincem henüz pek iyi değil."
+    },
+    {
+     "h": "A: 你的宿舍在哪儿？ B: 在Bornova。",
+     "p": "A: Nǐ de sùshè zài nǎr? B: Zài Bornova.",
+     "tr": "A: Yurdun nerede? B: Bornova'da."
+    },
+    {
+     "h": "她今年多大？",
+     "p": "Tā jīnnián duō dà?",
+     "tr": "O bu yıl kaç yaşında?"
+    },
+    {
+     "h": "她住在哪儿？",
+     "p": "Tā zhù zài nǎr?",
+     "tr": "O nerede oturuyor?"
+    },
+    {
+     "h": "她的妹妹几岁？",
+     "p": "Tā de mèimei jǐ suì?",
+     "tr": "Kız kardeşi kaç yaşında?"
+    },
+    {
+     "h": "她爸爸妈妈做什么工作？",
+     "p": "Tā bàba māma zuò shénme gōngzuò?",
+     "tr": "Annesi babası ne iş yapıyor?"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "baslik": "Yardım, bekleme, ettirgen 让, en ve uzak/yakın (Ünite 13)",
+   "notlar": [
+    "让: ettirgen yapı (-tırmak), izin vermek. A 让 B fiil nesne: 妈妈让孩子吃饭。 Olumsuz: 爸爸不让我们出去。",
+    "最: en. 我最喜欢的学生是你。",
+    "Fiil öbeği + 的 + isim: isimden önce sıfat cümlesi: 喝咖啡的人 kahve içen kişi, 我今天买的书 bugün aldığım kitap, 我们要去的地方 gideceğimiz yer.",
+    "帮助 ve 帮 ikisi de 'yardım etmek'; konuşmada 帮我一下 çok kullanılır.",
+    "等 'beklemek': üstteki radikal bambu 竹."
+   ],
+   "kelimeler": [
+    {
+     "h": "办",
+     "p": "bàn",
+     "tr": "halletmek, yapmak",
+     "ornek": {
+      "h": "你告诉我，我应该怎么办？",
+      "p": "Nǐ gàosu wǒ, wǒ yīnggāi zěnme bàn?",
+      "tr": "Sen söyle, ne yapmalıyım?"
+     }
+    },
+    {
+     "h": "怎么办",
+     "p": "zěnme bàn",
+     "tr": "ne yapmalı?",
+     "ornek": {
+      "h": "我怎么办？",
+      "p": "Wǒ zěnme bàn?",
+      "tr": "Ben ne yapayım?"
+     }
+    },
+    {
+     "h": "应该",
+     "p": "yīnggāi",
+     "tr": "-meli, gerekmek",
+     "ornek": {
+      "h": "你应该多休息。",
+      "p": "Nǐ yīnggāi duō xiūxi.",
+      "tr": "Daha çok dinlenmelisin."
+     }
+    },
+    {
+     "h": "帮助",
+     "p": "bāngzhù",
+     "tr": "yardım etmek",
+     "ornek": {
+      "h": "你可以帮助我吗？",
+      "p": "Nǐ kěyǐ bāngzhù wǒ ma?",
+      "tr": "Bana yardım edebilir misin?"
+     }
+    },
+    {
+     "h": "帮",
+     "p": "bāng",
+     "tr": "yardım etmek",
+     "ornek": {
+      "h": "你帮我一下吧。",
+      "p": "Nǐ bāng wǒ yíxià ba.",
+      "tr": "Hadi bana bir yardım et."
+     }
+    },
+    {
+     "h": "等",
+     "p": "děng",
+     "tr": "beklemek",
+     "not": "Bambu radikali 竹",
+     "ornek": {
+      "h": "请等一下。",
+      "p": "Qǐng děng yíxià.",
+      "tr": "Lütfen bir dakika bekleyin."
+     }
+    },
+    {
+     "h": "等一下",
+     "p": "děng yíxià",
+     "tr": "bir saniye bekle",
+     "ornek": {
+      "h": "等一下，我马上来。",
+      "p": "Děng yíxià, wǒ mǎshàng lái.",
+      "tr": "Bir saniye bekle, hemen geliyorum."
+     }
+    },
+    {
+     "h": "让",
+     "p": "ràng",
+     "tr": "-tırmak (ettirgen); izin vermek",
+     "ornek": {
+      "h": "老师让他们写汉字。",
+      "p": "Lǎoshī ràng tāmen xiě Hànzì.",
+      "tr": "Öğretmen onlara karakter yazdırdı."
+     }
+    },
+    {
+     "h": "孩子",
+     "p": "háizi",
+     "tr": "çocuk",
+     "ornek": {
+      "h": "妈妈让孩子吃饭。",
+      "p": "Māma ràng háizi chī fàn.",
+      "tr": "Annem çocuğa yemek yediriyor."
+     }
+    },
+    {
+     "h": "最",
+     "p": "zuì",
+     "tr": "en",
+     "ornek": {
+      "h": "我最喜欢的学生是你。",
+      "p": "Wǒ zuì xǐhuan de xuésheng shì nǐ.",
+      "tr": "En sevdiğim öğrenci sensin."
+     }
+    },
+    {
+     "h": "可能",
+     "p": "kěnéng",
+     "tr": "muhtemelen; mümkün",
+     "ornek": {
+      "h": "她们最可能在哪儿？",
+      "p": "Tāmen zuì kěnéng zài nǎr?",
+      "tr": "En büyük ihtimalle neredeler?"
+     }
+    },
+    {
+     "h": "远",
+     "p": "yuǎn",
+     "tr": "uzak",
+     "ornek": {
+      "h": "我们要去的地方很远。",
+      "p": "Wǒmen yào qù de dìfang hěn yuǎn.",
+      "tr": "Gideceğimiz yer çok uzak."
+     }
+    },
+    {
+     "h": "近",
+     "p": "jìn",
+     "tr": "yakın",
+     "ornek": {
+      "h": "我家离公司很近。",
+      "p": "Wǒ jiā lí gōngsī hěn jìn.",
+      "tr": "Evim şirkete çok yakın."
+     }
+    },
+    {
+     "h": "地方",
+     "p": "dìfang",
+     "tr": "yer",
+     "ornek": {
+      "h": "上星期我们吃饭的地方叫什么？",
+      "p": "Shàng xīngqī wǒmen chī fàn de dìfang jiào shénme?",
+      "tr": "Geçen hafta yemek yediğimiz yerin adı ne?"
+     }
+    },
+    {
+     "h": "东西",
+     "p": "dōngxi",
+     "tr": "şey, eşya",
+     "ornek": {
+      "h": "你买了什么东西？",
+      "p": "Nǐ mǎi le shénme dōngxi?",
+      "tr": "Ne aldın?"
+     }
+    }
+   ],
+   "cumleler": [
+    {
+     "h": "我帮助爸爸。",
+     "p": "Wǒ bāngzhù bàba.",
+     "tr": "Babama yardım ediyorum."
+    },
+    {
+     "h": "你可以帮我吗？",
+     "p": "Nǐ kěyǐ bāng wǒ ma?",
+     "tr": "Bana yardım edebilir misin?"
+    },
+    {
+     "h": "爸爸不让我们出去。",
+     "p": "Bàba bú ràng wǒmen chūqu.",
+     "tr": "Babam dışarı çıkmamıza izin vermiyor."
+    },
+    {
+     "h": "我妈妈让我买苹果。",
+     "p": "Wǒ māma ràng wǒ mǎi píngguǒ.",
+     "tr": "Annem bana elma aldırdı."
+    },
+    {
+     "h": "我今天买的书很贵。",
+     "p": "Wǒ jīntiān mǎi de shū hěn guì.",
+     "tr": "Bugün aldığım kitap çok pahalı."
+    },
+    {
+     "h": "你那天穿的衣服很漂亮。",
+     "p": "Nǐ nà tiān chuān de yīfu hěn piàoliang.",
+     "tr": "O gün giydiğin giysi çok güzeldi."
+    },
+    {
+     "h": "喝咖啡的人是我爸爸。",
+     "p": "Hē kāfēi de rén shì wǒ bàba.",
+     "tr": "Kahve içen kişi benim babam."
+    },
+    {
+     "h": "做饭的人是中国人吗？",
+     "p": "Zuò fàn de rén shì Zhōngguórén ma?",
+     "tr": "Yemek yapan kişi Çinli mi?"
+    },
+    {
+     "h": "开车的人太高兴了。",
+     "p": "Kāi chē de rén tài gāoxìng le.",
+     "tr": "Arabayı süren kişi çok mutlu."
+    },
+    {
+     "h": "我们认识的时候，他在中国。",
+     "p": "Wǒmen rènshi de shíhou, tā zài Zhōngguó.",
+     "tr": "Tanıştığımızda o Çin'deydi.",
+     "not": "Tahtada sonunda 了 vardı"
+    }
+   ]
   }
  ]
 };
